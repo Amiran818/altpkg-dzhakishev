@@ -39,3 +39,11 @@ lab05/sources/*.out
 lab06/sources/dzgrep
 lab06/sources/dzgrep-*
 lab06/sources/dzsubst
+# продукты сборки lab07
+lab07/sources/mvfile
+lab07/sources/fops
+lab07/sources/rnd
+lab07/sources/rnd-*
+lab07/sources/*.so
+lab07/sources/t-*
+lab07/sources/fops-*.tmp
