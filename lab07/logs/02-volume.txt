@@ -1,0 +1,3 @@
+   345 /home/user/lab07-work/altpkg-dzhakishev/lab07/logs/02-nof.log
+   924 /home/user/lab07-work/altpkg-dzhakishev/lab07/logs/02-f.log
+  1269 итого

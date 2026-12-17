@@ -1,0 +1,5 @@
+все вызовы:            168
+-e trace=%file:        66
+-e trace=openat:       37
+-e trace=openat -z:    23
+-z -P /etc/ld.so.cache: 2

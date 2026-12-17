@@ -1,0 +1,7 @@
+getpid()                                = 5206
+ > /usr/lib64/libc.so.6(__getpid+0x7) [0xe0b07]
+ > /home/user/lab07-work/altpkg-dzhakishev/lab07/sources/rnd(main+0x24) [0x10c4]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/lab07-work/altpkg-dzhakishev/lab07/sources/rnd(_start+0x20) [0x1170]
++++ exited with 0 +++

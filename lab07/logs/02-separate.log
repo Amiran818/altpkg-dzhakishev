@@ -1,0 +1,11 @@
+25134 execve("/usr/bin/sh", ["sh", "-c", "ls /usr | wc -l; date +%Y > /dev"...], 0x7ffd7a2c7880 /* 61 vars */) = 0
+25136 execve("/usr/bin/ls", ["ls", "/usr"], 0x560be3b1d8a0 /* 61 vars */) = 0
+25137 execve("/usr/bin/wc", ["wc", "-l"], 0x560be3b1d8a0 /* 61 vars */) = 0
+25137 +++ exited with 0 +++
+25136 +++ exited with 0 +++
+25134 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=25137, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+25138 execve("/usr/bin/date", ["date", "+%Y"], 0x560be3b1d8a0 /* 61 vars */) = 0
+25138 +++ exited with 0 +++
+25134 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=25138, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+25134 execve("/usr/bin/uname", ["uname", "-s"], 0x560be3b21620 /* 61 vars */) = 0
+25134 +++ exited with 0 +++

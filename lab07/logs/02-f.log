@@ -1,0 +1,924 @@
+25058 execve("/usr/bin/sh", ["sh", "-c", "ls /usr | wc -l; date +%Y > /dev"...], 0x7ffc21d6bf18 /* 61 vars */) = 0
+25058 brk(NULL)                         = 0x5634aa4ff000
+25058 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=89351, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 89351, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce84000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+25058 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+25058 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25058 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f754ce82000
+25058 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25058 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f754cc9a000
+25058 mmap(0x7f754ccc0000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7f754ccc0000
+25058 mmap(0x7f754ce1a000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000) = 0x7f754ce1a000
+25058 mmap(0x7f754ce6f000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000) = 0x7f754ce6f000
+25058 mmap(0x7f754ce75000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f754ce75000
+25058 close(3)                          = 0
+25058 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f754cc97000
+25058 arch_prctl(ARCH_SET_FS, 0x7f754cc97740) = 0
+25058 set_tid_address(0x7f754cc97a10)   = 25058
+25058 set_robust_list(0x7f754cc97a20, 24) = 0
+25058 rseq(0x7f754cc98060, 0x20, 0, 0x53053053) = 0
+25058 mprotect(0x7f754ce6f000, 16384, PROT_READ) = 0
+25058 mprotect(0x563470fad000, 8192, PROT_READ) = 0
+25058 mprotect(0x7f754ced2000, 8192, PROT_READ) = 0
+25058 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+25058 munmap(0x7f754ce84000, 89351)     = 0
+25058 openat(AT_FDCWD, "/dev/tty", O_RDWR|O_NONBLOCK) = 3
+25058 close(3)                          = 0
+25058 getrandom("\x3e\xaf\xb3\xe3\xbb\x38\xb6\x5c", 8, GRND_NONBLOCK) = 8
+25058 brk(NULL)                         = 0x5634aa4ff000
+25058 brk(0x5634aa520000)               = 0x5634aa520000
+25058 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=341, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 341, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce99000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27012, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 27012, PROT_READ, MAP_SHARED, 3, 0) = 0x7f754ce92000
+25058 close(3)                          = 0
+25058 futex(0x7f754ce7472c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce91000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=52, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 52, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce90000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=165, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 165, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce8f000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce8e000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce8d000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=70, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 70, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce8c000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=294, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 294, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce8b000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=2586930, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 2586930, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ca00000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=3416, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 3416, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce8a000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=58, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 58, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754ce89000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=357584, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 357584, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f754c9a8000
+25058 close(3)                          = 0
+25058 getuid()                          = 1000
+25058 getgid()                          = 1000
+25058 geteuid()                         = 1000
+25058 getegid()                         = 1000
+25058 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+25058 sysinfo({uptime=2755, loads=[2784, 9536, 17280], totalram=4109946880, freeram=137453568, sharedram=80429056, bufferram=74498048, totalswap=8218734592, freeswap=8155316224, procs=735, totalhigh=0, freehigh=0, mem_unit=1}) = 0
+25058 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+25058 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+25058 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+25058 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+25058 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+25058 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+25058 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+25058 rt_sigaction(SIGQUIT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 uname({sysname="Linux", nodename="RDSU", ...}) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/lab07-work/altpkg-dzhakishev/lab07", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user", {st_mode=S_IFDIR|0700, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/lab07-work", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/lab07-work/altpkg-dzhakishev", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/lab07-work/altpkg-dzhakishev/lab07", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/lab06-work/glob", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 getpid()                          = 25058
+25058 getppid()                         = 25056
+25058 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/bin/sh", 0x7ffd0caa3200, 0) = -1 ENOENT (Нет такого файла или каталога)
+25058 newfstatat(AT_FDCWD, "/usr/bin/sh", {st_mode=S_IFREG|0755, st_size=881560, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/usr/bin/sh", {st_mode=S_IFREG|0755, st_size=881560, ...}, 0) = 0
+25058 geteuid()                         = 1000
+25058 getegid()                         = 1000
+25058 getuid()                          = 1000
+25058 getgid()                          = 1000
+25058 access("/usr/bin/sh", X_OK)       = 0
+25058 newfstatat(AT_FDCWD, "/usr/bin/sh", {st_mode=S_IFREG|0755, st_size=881560, ...}, 0) = 0
+25058 geteuid()                         = 1000
+25058 getegid()                         = 1000
+25058 getuid()                          = 1000
+25058 getgid()                          = 1000
+25058 access("/usr/bin/sh", R_OK)       = 0
+25058 getpid()                          = 25058
+25058 getppid()                         = 25056
+25058 getpid()                          = 25058
+25058 getppid()                         = 25056
+25058 getpgrp()                         = 5818
+25058 ioctl(2, TIOCGPGRP, [5818])       = 0
+25058 rt_sigaction(SIGCHLD, {sa_handler=0x563470f27650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 prlimit64(0, RLIMIT_NPROC, NULL, {rlim_cur=4*1024, rlim_max=5*1024}) = 0
+25058 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+25058 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+25058 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0
+25058 fcntl(0, F_GETFD)                 = 0
+25058 pipe2([3, 4], 0)                  = 0
+25058 rt_sigprocmask(SIG_BLOCK, NULL, [CHLD], 8) = 0
+25058 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD], [CHLD], 8) = 0
+25058 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+25059 set_robust_list(0x7f754cc97a20, 24) = 0
+25058 <... clone resumed>, child_tidptr=0x7f754cc97a10) = 25059
+25059 getpid()                          = 25059
+25058 rt_sigprocmask(SIG_SETMASK, [CHLD] <unfinished ...>
+25059 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+25059 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25058 <... rt_sigprocmask resumed>, NULL, 8) = 0
+25059 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 close(3 <unfinished ...>
+25058 close(4 <unfinished ...>
+25059 <... close resumed>)              = 0
+25059 dup2(4, 1)                        = 1
+25059 close(4)                          = 0
+25058 <... close resumed>)              = 0
+25059 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25059 newfstatat(AT_FDCWD, "/home/user/bin/ls", 0x7ffd0caa2b00, 0) = -1 ENOENT (Нет такого файла или каталога)
+25059 newfstatat(AT_FDCWD, "/usr/bin/ls" <unfinished ...>
+25058 close(4 <unfinished ...>
+25059 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=138112, ...}, 0) = 0
+25059 newfstatat(AT_FDCWD, "/usr/bin/ls", {st_mode=S_IFREG|0755, st_size=138112, ...}, 0) = 0
+25058 <... close resumed>)              = -1 EBADF (Неправильный дескриптор файла)
+25059 geteuid()                         = 1000
+25059 getegid()                         = 1000
+25059 getuid()                          = 1000
+25059 getgid()                          = 1000
+25059 access("/usr/bin/ls", X_OK <unfinished ...>
+25058 rt_sigprocmask(SIG_BLOCK, NULL <unfinished ...>
+25059 <... access resumed>)             = 0
+25059 newfstatat(AT_FDCWD, "/usr/bin/ls", {st_mode=S_IFREG|0755, st_size=138112, ...}, 0) = 0
+25059 geteuid()                         = 1000
+25059 getegid()                         = 1000
+25059 getuid( <unfinished ...>
+25058 <... rt_sigprocmask resumed>, [CHLD], 8) = 0
+25059 <... getuid resumed>)             = 1000
+25059 getgid()                          = 1000
+25059 access("/usr/bin/ls", R_OK)       = 0
+25058 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD] <unfinished ...>
+25059 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, {sa_handler=0x563470f27650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 <... rt_sigprocmask resumed>, [CHLD], 8) = 0
+25059 execve("/usr/bin/ls", ["ls", "/usr"], 0x5634aa5118a0 /* 61 vars */ <unfinished ...>
+25058 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f754cc97a10) = 25060
+25060 set_robust_list(0x7f754cc97a20, 24 <unfinished ...>
+25059 <... execve resumed>)             = 0
+25058 rt_sigprocmask(SIG_SETMASK, [CHLD] <unfinished ...>
+25060 <... set_robust_list resumed>)    = 0
+25059 brk(NULL <unfinished ...>
+25058 <... rt_sigprocmask resumed>, NULL, 8) = 0
+25060 getpid( <unfinished ...>
+25059 <... brk resumed>)                = 0x557e57396000
+25058 close(3 <unfinished ...>
+25060 <... getpid resumed>)             = 25060
+25059 access("/etc/ld.so.preload", R_OK <unfinished ...>
+25058 <... close resumed>)              = 0
+25060 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+25059 <... access resumed>)             = -1 ENOENT (Нет такого файла или каталога)
+25058 rt_sigprocmask(SIG_BLOCK, [CHLD] <unfinished ...>
+25060 <... rt_sigprocmask resumed>, NULL, 8) = 0
+25059 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+25058 <... rt_sigprocmask resumed>, [CHLD], 8) = 0
+25060 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25059 <... openat resumed>)             = 3
+25058 rt_sigprocmask(SIG_SETMASK, [CHLD] <unfinished ...>
+25060 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 newfstatat(3, "" <unfinished ...>
+25058 <... rt_sigprocmask resumed>, NULL, 8) = 0
+25060 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25059 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=89351, ...}, AT_EMPTY_PATH) = 0
+25058 rt_sigprocmask(SIG_BLOCK, [CHLD] <unfinished ...>
+25060 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 mmap(NULL, 89351, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+25058 <... rt_sigprocmask resumed>, [CHLD], 8) = 0
+25060 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb43407000
+25058 rt_sigaction(SIGINT, {sa_handler=0x563470f29fd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25060 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 close(3 <unfinished ...>
+25058 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25060 dup2(3, 0 <unfinished ...>
+25059 <... close resumed>)              = 0
+25058 wait4(-1 <unfinished ...>
+25060 <... dup2 resumed>)               = 0
+25059 openat(AT_FDCWD, "/lib64/libtinfo.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+25060 close(3 <unfinished ...>
+25059 <... openat resumed>)             = 3
+25060 <... close resumed>)              = 0
+25059 read(3 <unfinished ...>
+25060 newfstatat(AT_FDCWD, "." <unfinished ...>
+25059 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+25060 <... newfstatat resumed>, {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25059 newfstatat(3, "" <unfinished ...>
+25060 newfstatat(AT_FDCWD, "/home/user/bin/wc" <unfinished ...>
+25059 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=213720, ...}, AT_EMPTY_PATH) = 0
+25060 <... newfstatat resumed>, 0x7ffd0caa2b00, 0) = -1 ENOENT (Нет такого файла или каталога)
+25059 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+25060 newfstatat(AT_FDCWD, "/usr/bin/wc" <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb43405000
+25060 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=51696, ...}, 0) = 0
+25059 mmap(NULL, 216768, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+25060 newfstatat(AT_FDCWD, "/usr/bin/wc" <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb433d0000
+25060 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=51696, ...}, 0) = 0
+25059 mmap(0x7fdb433df000, 77824, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000 <unfinished ...>
+25060 geteuid( <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb433df000
+25060 <... geteuid resumed>)            = 1000
+25059 mmap(0x7fdb433f2000, 57344, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x22000 <unfinished ...>
+25060 getegid( <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb433f2000
+25060 <... getegid resumed>)            = 1000
+25059 mmap(0x7fdb43400000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2f000 <unfinished ...>
+25060 getuid( <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb43400000
+25060 <... getuid resumed>)             = 1000
+25059 close(3 <unfinished ...>
+25060 getgid( <unfinished ...>
+25059 <... close resumed>)              = 0
+25060 <... getgid resumed>)             = 1000
+25059 openat(AT_FDCWD, "/lib64/libselinux.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+25060 access("/usr/bin/wc", X_OK)       = 0
+25059 <... openat resumed>)             = 3
+25060 newfstatat(AT_FDCWD, "/usr/bin/wc" <unfinished ...>
+25059 read(3 <unfinished ...>
+25060 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=51696, ...}, 0) = 0
+25059 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+25060 geteuid( <unfinished ...>
+25059 newfstatat(3, "" <unfinished ...>
+25060 <... geteuid resumed>)            = 1000
+25059 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=188832, ...}, AT_EMPTY_PATH) = 0
+25060 getegid( <unfinished ...>
+25059 mmap(NULL, 200248, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+25060 <... getegid resumed>)            = 1000
+25059 <... mmap resumed>)               = 0x7fdb4339f000
+25060 getuid( <unfinished ...>
+25059 mmap(0x7fdb433a6000, 122880, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x7000 <unfinished ...>
+25060 <... getuid resumed>)             = 1000
+25059 <... mmap resumed>)               = 0x7fdb433a6000
+25060 getgid( <unfinished ...>
+25059 mmap(0x7fdb433c4000, 32768, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x25000 <unfinished ...>
+25060 <... getgid resumed>)             = 1000
+25059 <... mmap resumed>)               = 0x7fdb433c4000
+25060 access("/usr/bin/wc", R_OK <unfinished ...>
+25059 mmap(0x7fdb433cc000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2c000 <unfinished ...>
+25060 <... access resumed>)             = 0
+25059 <... mmap resumed>)               = 0x7fdb433cc000
+25060 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25059 mmap(0x7fdb433ce000, 7736, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+25060 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 <... mmap resumed>)               = 0x7fdb433ce000
+25059 close(3)                          = 0
+25060 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25059 openat(AT_FDCWD, "/lib64/libcap.so.2", O_RDONLY|O_CLOEXEC) = 3
+25060 <... rt_sigaction resumed>, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\240x\0\0\0\0\0\0"..., 832) = 832
+25059 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=48072, ...}, AT_EMPTY_PATH) = 0
+25060 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20} <unfinished ...>
+25059 mmap(NULL, 45704, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7fdb43393000
+25059 mmap(0x7fdb43396000, 20480, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000 <unfinished ...>
+25060 <... rt_sigaction resumed>, {sa_handler=0x563470f27650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25059 <... mmap resumed>)               = 0x7fdb43396000
+25059 mmap(0x7fdb4339b000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8000 <unfinished ...>
+25060 execve("/usr/bin/wc", ["wc", "-l"], 0x5634aa5118a0 /* 61 vars */ <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb4339b000
+25059 mmap(0x7fdb4339d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xa000) = 0x7fdb4339d000
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+25059 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+25059 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25059 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+25059 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25059 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7fdb431ab000
+25059 mmap(0x7fdb431d1000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7fdb431d1000
+25059 mmap(0x7fdb4332b000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000) = 0x7fdb4332b000
+25059 mmap(0x7fdb43380000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000) = 0x7fdb43380000
+25059 mmap(0x7fdb43386000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fdb43386000
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/lib64/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+25059 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=690912, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 688888, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7fdb43102000
+25059 mmap(0x7fdb43105000, 483328, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x7fdb43105000
+25059 mmap(0x7fdb4317b000, 188416, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x79000 <unfinished ...>
+25060 <... execve resumed>)             = 0
+25059 <... mmap resumed>)               = 0x7fdb4317b000
+25059 mmap(0x7fdb431a9000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xa7000) = 0x7fdb431a9000
+25059 close(3 <unfinished ...>
+25060 brk(NULL <unfinished ...>
+25059 <... close resumed>)              = 0
+25059 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+25060 <... brk resumed>)                = 0x560cf357f000
+25059 <... mmap resumed>)               = 0x7fdb43100000
+25059 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fdb430fd000
+25059 arch_prctl(ARCH_SET_FS, 0x7fdb430fd800) = 0
+25059 set_tid_address(0x7fdb430fdad0)   = 25059
+25059 set_robust_list(0x7fdb430fdae0, 24) = 0
+25059 rseq(0x7fdb430fe120, 0x20, 0, 0x53053053) = 0
+25059 mprotect(0x7fdb43380000, 16384, PROT_READ) = 0
+25059 mprotect(0x7fdb431a9000, 4096, PROT_READ) = 0
+25059 mprotect(0x7fdb4339d000, 4096, PROT_READ) = 0
+25059 mprotect(0x7fdb433cc000, 4096, PROT_READ) = 0
+25059 mprotect(0x7fdb43400000, 16384, PROT_READ) = 0
+25059 mprotect(0x557e28edf000, 8192, PROT_READ) = 0
+25059 mprotect(0x7fdb43455000, 8192, PROT_READ) = 0
+25059 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+25059 munmap(0x7fdb43407000, 89351)     = 0
+25059 prctl(PR_CAPBSET_READ, CAP_MAC_OVERRIDE) = 1
+25059 prctl(PR_CAPBSET_READ, 0x30 /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+25059 prctl(PR_CAPBSET_READ, CAP_CHECKPOINT_RESTORE) = 1
+25059 prctl(PR_CAPBSET_READ, 0x2c /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+25059 prctl(PR_CAPBSET_READ, 0x2a /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+25059 prctl(PR_CAPBSET_READ, 0x29 /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+25059 statfs("/sys/fs/selinux", 0x7ffd7ca9c490) = -1 ENOENT (Нет такого файла или каталога)
+25059 statfs("/selinux", {f_type=EXT2_SUPER_MAGIC, f_bsize=4096, f_blocks=7220224, f_bfree=1007357, f_bavail=648535, f_files=1851392, f_ffree=1526340, f_fsid={val=[0x3404d4de, 0xef061be7]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_RELATIME}) = 0
+25059 getrandom("\x39\x47\xa8\x16\xaf\x01\x8c\x6c", 8, GRND_NONBLOCK) = 8
+25059 brk(NULL)                         = 0x557e57396000
+25059 brk(0x557e573b7000)               = 0x557e573b7000
+25059 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+25059 read(3, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tbd"..., 1024) = 351
+25059 read(3, "", 1024)                 = 0
+25059 close(3)                          = 0
+25059 access("/etc/selinux/config", F_OK) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=341, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 341, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb4341c000
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27012, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 27012, PROT_READ, MAP_SHARED, 3, 0) = 0x7fdb43415000
+25059 close(3)                          = 0
+25059 futex(0x7fdb4338572c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb43414000
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "" <unfinished ...>
+25060 access("/etc/ld.so.preload", R_OK <unfinished ...>
+25059 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=52, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 52, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb43413000
+25060 <... access resumed>)             = -1 ENOENT (Нет такого файла или каталога)
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+25060 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+25059 <... openat resumed>)             = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=165, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 165, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+25060 <... openat resumed>)             = 3
+25059 <... mmap resumed>)               = 0x7fdb43412000
+25059 close(3)                          = 0
+25060 newfstatat(3, "" <unfinished ...>
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "" <unfinished ...>
+25060 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=89351, ...}, AT_EMPTY_PATH) = 0
+25059 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb43411000
+25059 close(3)                          = 0
+25060 mmap(NULL, 89351, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+25060 <... mmap resumed>)               = 0x7f63ca53f000
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb43410000
+25059 close(3 <unfinished ...>
+25060 close(3 <unfinished ...>
+25059 <... close resumed>)              = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+25060 <... close resumed>)              = 0
+25059 <... openat resumed>)             = 3
+25059 newfstatat(3, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25060 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=70, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 70, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb4340f000
+25059 close(3 <unfinished ...>
+25060 <... openat resumed>)             = 3
+25059 <... close resumed>)              = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 read(3 <unfinished ...>
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=294, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 294, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+25060 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+25059 <... mmap resumed>)               = 0x7fdb4340e000
+25059 close(3)                          = 0
+25060 pread64(3 <unfinished ...>
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+25060 <... pread64 resumed>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=2586930, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 2586930, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb42e00000
+25059 close(3 <unfinished ...>
+25060 newfstatat(3, "" <unfinished ...>
+25059 <... close resumed>)              = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=3416, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 3416, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+25060 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb4340d000
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+25060 <... mmap resumed>)               = 0x7f63ca53d000
+25059 <... openat resumed>)             = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=58, ...}, AT_EMPTY_PATH) = 0
+25059 mmap(NULL, 58, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+25060 pread64(3 <unfinished ...>
+25059 <... mmap resumed>)               = 0x7fdb4340c000
+25059 close(3)                          = 0
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 <... pread64 resumed>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25059 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+25059 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=357584, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+25059 mmap(NULL, 357584, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fdb430a5000
+25059 close(3)                          = 0
+25060 <... mmap resumed>)               = 0x7f63ca355000
+25059 ioctl(1, TCGETS <unfinished ...>
+25060 mmap(0x7f63ca37b000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000 <unfinished ...>
+25059 <... ioctl resumed>, 0x7ffd7ca9c330) = -1 ENOTTY (Неприменимый к данному устройству ioctl)
+25059 statx(AT_FDCWD, "/usr", AT_STATX_SYNC_AS_STAT|AT_NO_AUTOMOUNT, STATX_MODE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+25060 <... mmap resumed>)               = 0x7f63ca37b000
+25059 openat(AT_FDCWD, "/usr", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+25059 newfstatat(3, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(0x7f63ca4d5000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000 <unfinished ...>
+25059 getdents64(3, 0x557e5739fe30 /* 15 entries */, 32768) = 416
+25059 getdents64(3, 0x557e5739fe30 /* 0 entries */, 32768) = 0
+25060 <... mmap resumed>)               = 0x7f63ca4d5000
+25059 close(3)                          = 0
+25059 newfstatat(1, "" <unfinished ...>
+25060 mmap(0x7f63ca52a000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000 <unfinished ...>
+25059 <... newfstatat resumed>, {st_mode=S_IFIFO|0600, st_size=0, ...}, AT_EMPTY_PATH) = 0
+25059 write(1, "bin\netc\ngames\ninclude\nlib\nlib64\n"..., 72) = 72
+25059 close(1 <unfinished ...>
+25060 <... mmap resumed>)               = 0x7f63ca52a000
+25059 <... close resumed>)              = 0
+25059 close(2)                          = 0
+25060 mmap(0x7f63ca530000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+25059 exit_group(0)                     = ?
+25060 <... mmap resumed>)               = 0x7f63ca530000
+25059 +++ exited with 0 +++
+25058 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 25059
+25060 close(3 <unfinished ...>
+25058 wait4(-1 <unfinished ...>
+25060 <... close resumed>)              = 0
+25060 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f63ca352000
+25060 arch_prctl(ARCH_SET_FS, 0x7f63ca352740) = 0
+25060 set_tid_address(0x7f63ca352a10)   = 25060
+25060 set_robust_list(0x7f63ca352a20, 24) = 0
+25060 rseq(0x7f63ca353060, 0x20, 0, 0x53053053) = 0
+25060 mprotect(0x7f63ca52a000, 16384, PROT_READ) = 0
+25060 mprotect(0x560cd6dc2000, 4096, PROT_READ) = 0
+25060 mprotect(0x7f63ca58d000, 8192, PROT_READ) = 0
+25060 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+25060 munmap(0x7f63ca53f000, 89351)     = 0
+25060 getrandom("\x9e\x3c\xa7\x45\xc3\xfc\x59\xf4", 8, GRND_NONBLOCK) = 8
+25060 brk(NULL)                         = 0x560cf357f000
+25060 brk(0x560cf35a0000)               = 0x560cf35a0000
+25060 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=341, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 341, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca554000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27012, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 27012, PROT_READ, MAP_SHARED, 3, 0) = 0x7f63ca54d000
+25060 close(3)                          = 0
+25060 futex(0x7f63ca52f72c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca54c000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=52, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 52, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca54b000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=165, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 165, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca54a000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca549000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca548000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=70, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 70, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca547000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=294, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 294, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca546000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=2586930, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 2586930, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca000000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=3416, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 3416, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca545000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=58, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 58, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca544000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=357584, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 357584, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca2fa000
+25060 close(3)                          = 0
+25060 openat(AT_FDCWD, "/usr/share/locale/ru_RU.UTF-8/LC_MESSAGES/coreutils.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/share/locale/ru_RU.utf8/LC_MESSAGES/coreutils.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/share/locale/ru_RU/LC_MESSAGES/coreutils.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/share/locale/ru.UTF-8/LC_MESSAGES/coreutils.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/share/locale/ru.utf8/LC_MESSAGES/coreutils.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+25060 openat(AT_FDCWD, "/usr/share/locale/ru/LC_MESSAGES/coreutils.mo", O_RDONLY) = 3
+25060 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=454196, ...}, AT_EMPTY_PATH) = 0
+25060 mmap(NULL, 454196, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f63ca28b000
+25060 close(3)                          = 0
+25060 fadvise64(0, 0, 0, POSIX_FADV_SEQUENTIAL) = -1 ESPIPE (Недопустимая операция смещения)
+25060 read(0, "bin\netc\ngames\ninclude\nlib\nlib64\n"..., 16384) = 72
+25060 read(0, "", 16384)                = 0
+25060 newfstatat(1, "", {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}, AT_EMPTY_PATH) = 0
+25060 write(1, "13\n", 3)               = 3
+25060 close(0)                          = 0
+25060 close(1)                          = 0
+25060 close(2)                          = 0
+25060 exit_group(0)                     = ?
+25060 +++ exited with 0 +++
+25058 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 25060
+25058 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=0x563470f29fd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 ioctl(2, TIOCGWINSZ, {ws_row=48, ws_col=178, ws_xpixel=0, ws_ypixel=0}) = 0
+25058 rt_sigprocmask(SIG_SETMASK, [CHLD], NULL, 8) = 0
+25058 close(3)                          = -1 EBADF (Неправильный дескриптор файла)
+25058 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+25058 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=25059, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+25058 wait4(-1, 0x7ffd0caa2b50, WNOHANG, NULL) = -1 ECHILD (Нет дочерних процессов)
+25058 rt_sigreturn({mask=[]})           = 0
+25058 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/bin/date", 0x7ffd0caa2db0, 0) = -1 ENOENT (Нет такого файла или каталога)
+25058 newfstatat(AT_FDCWD, "/usr/bin/date", {st_mode=S_IFREG|0755, st_size=104864, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/usr/bin/date", {st_mode=S_IFREG|0755, st_size=104864, ...}, 0) = 0
+25058 geteuid()                         = 1000
+25058 getegid()                         = 1000
+25058 getuid()                          = 1000
+25058 getgid()                          = 1000
+25058 access("/usr/bin/date", X_OK)     = 0
+25058 newfstatat(AT_FDCWD, "/usr/bin/date", {st_mode=S_IFREG|0755, st_size=104864, ...}, 0) = 0
+25058 geteuid()                         = 1000
+25058 getegid()                         = 1000
+25058 getuid()                          = 1000
+25058 getgid()                          = 1000
+25058 access("/usr/bin/date", R_OK)     = 0
+25058 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+25058 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD], [], 8) = 0
+25058 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f754cc97a10) = 25062
+25058 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+25058 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0
+25058 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+25062 set_robust_list(0x7f754cc97a20, 24 <unfinished ...>
+25058 <... rt_sigprocmask resumed>, NULL, 8) = 0
+25058 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0
+25058 rt_sigaction(SIGINT, {sa_handler=0x563470f29fd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 wait4(-1 <unfinished ...>
+25062 <... set_robust_list resumed>)    = 0
+25062 getpid()                          = 25062
+25062 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+25062 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25062 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25062 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25062 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25062 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25062 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, {sa_handler=0x563470f27650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25062 openat(AT_FDCWD, "/dev/null", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3
+25062 dup2(3, 1)                        = 1
+25062 close(3)                          = 0
+25062 execve("/usr/bin/date", ["date", "+%Y"], 0x5634aa5118a0 /* 61 vars */) = 0
+25062 brk(NULL)                         = 0x55e30e765000
+25062 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=89351, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 89351, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a79e000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+25062 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+25062 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25062 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8c4a79c000
+25062 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25062 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f8c4a5b4000
+25062 mmap(0x7f8c4a5da000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7f8c4a5da000
+25062 mmap(0x7f8c4a734000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000) = 0x7f8c4a734000
+25062 mmap(0x7f8c4a789000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000) = 0x7f8c4a789000
+25062 mmap(0x7f8c4a78f000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f8c4a78f000
+25062 close(3)                          = 0
+25062 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8c4a5b1000
+25062 arch_prctl(ARCH_SET_FS, 0x7f8c4a5b1740) = 0
+25062 set_tid_address(0x7f8c4a5b1a10)   = 25062
+25062 set_robust_list(0x7f8c4a5b1a20, 24) = 0
+25062 rseq(0x7f8c4a5b2060, 0x20, 0, 0x53053053) = 0
+25062 mprotect(0x7f8c4a789000, 16384, PROT_READ) = 0
+25062 mprotect(0x55e2e819f000, 8192, PROT_READ) = 0
+25062 mprotect(0x7f8c4a7ec000, 8192, PROT_READ) = 0
+25062 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+25062 munmap(0x7f8c4a79e000, 89351)     = 0
+25062 getrandom("\x83\x71\xee\x11\xd4\xfe\x3e\x71", 8, GRND_NONBLOCK) = 8
+25062 brk(NULL)                         = 0x55e30e765000
+25062 brk(0x55e30e786000)               = 0x55e30e786000
+25062 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=341, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 341, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7b3000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27012, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 27012, PROT_READ, MAP_SHARED, 3, 0) = 0x7f8c4a7ac000
+25062 close(3)                          = 0
+25062 futex(0x7f8c4a78e72c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7ab000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=52, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 52, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7aa000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=165, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 165, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7a9000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7a8000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7a7000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=70, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 70, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7a6000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=294, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 294, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7a5000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=2586930, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 2586930, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a200000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=3416, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 3416, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7a4000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=58, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 58, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a7a3000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25062 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=357584, ...}, AT_EMPTY_PATH) = 0
+25062 mmap(NULL, 357584, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8c4a559000
+25062 close(3)                          = 0
+25062 openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=908, ...}, AT_EMPTY_PATH) = 0
+25062 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=908, ...}, AT_EMPTY_PATH) = 0
+25062 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 908
+25062 lseek(3, -857, SEEK_CUR)          = 51
+25062 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 857
+25062 close(3)                          = 0
+25062 newfstatat(1, "", {st_mode=S_IFCHR|0666, st_rdev=makedev(0x1, 0x3), ...}, AT_EMPTY_PATH) = 0
+25062 ioctl(1, TCGETS, 0x7ffed818ffe0)  = -1 ENOTTY (Неприменимый к данному устройству ioctl)
+25062 write(1, "2026\n", 5)             = 5
+25062 close(1)                          = 0
+25062 close(2)                          = 0
+25062 exit_group(0)                     = ?
+25062 +++ exited with 0 +++
+25058 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 25062
+25058 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=0x563470f29fd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 ioctl(2, TIOCGWINSZ, {ws_row=48, ws_col=178, ws_xpixel=0, ws_ypixel=0}) = 0
+25058 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+25058 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=25062, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+25058 wait4(-1, 0x7ffd0caa2a90, WNOHANG, NULL) = -1 ECHILD (Нет дочерних процессов)
+25058 rt_sigreturn({mask=[]})           = 0
+25058 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/home/user/bin/uname", 0x7ffd0caa2ed0, 0) = -1 ENOENT (Нет такого файла или каталога)
+25058 newfstatat(AT_FDCWD, "/usr/bin/uname", {st_mode=S_IFREG|0755, st_size=31136, ...}, 0) = 0
+25058 newfstatat(AT_FDCWD, "/usr/bin/uname", {st_mode=S_IFREG|0755, st_size=31136, ...}, 0) = 0
+25058 geteuid()                         = 1000
+25058 getegid()                         = 1000
+25058 getuid()                          = 1000
+25058 getgid()                          = 1000
+25058 access("/usr/bin/uname", X_OK)    = 0
+25058 newfstatat(AT_FDCWD, "/usr/bin/uname", {st_mode=S_IFREG|0755, st_size=31136, ...}, 0) = 0
+25058 geteuid()                         = 1000
+25058 getegid()                         = 1000
+25058 getuid()                          = 1000
+25058 getgid()                          = 1000
+25058 access("/usr/bin/uname", R_OK)    = 0
+25058 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, {sa_handler=0x563470f27650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f754ccd7a20}, 8) = 0
+25058 execve("/usr/bin/uname", ["uname", "-s"], 0x5634aa515620 /* 61 vars */) = 0
+25058 brk(NULL)                         = 0x5570ea704000
+25058 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=89351, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 89351, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec797000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+25058 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+25058 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25058 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1fec795000
+25058 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+25058 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f1fec5ad000
+25058 mmap(0x7f1fec5d3000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7f1fec5d3000
+25058 mmap(0x7f1fec72d000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000) = 0x7f1fec72d000
+25058 mmap(0x7f1fec782000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000) = 0x7f1fec782000
+25058 mmap(0x7f1fec788000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f1fec788000
+25058 close(3)                          = 0
+25058 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1fec5aa000
+25058 arch_prctl(ARCH_SET_FS, 0x7f1fec5aa740) = 0
+25058 set_tid_address(0x7f1fec5aaa10)   = 25058
+25058 set_robust_list(0x7f1fec5aaa20, 24) = 0
+25058 rseq(0x7f1fec5ab060, 0x20, 0, 0x53053053) = 0
+25058 mprotect(0x7f1fec782000, 16384, PROT_READ) = 0
+25058 mprotect(0x5570c3180000, 4096, PROT_READ) = 0
+25058 mprotect(0x7f1fec7e5000, 8192, PROT_READ) = 0
+25058 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+25058 munmap(0x7f1fec797000, 89351)     = 0
+25058 getrandom("\xac\x85\x4f\x9a\x8e\x3b\xec\x9c", 8, GRND_NONBLOCK) = 8
+25058 brk(NULL)                         = 0x5570ea704000
+25058 brk(0x5570ea725000)               = 0x5570ea725000
+25058 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=341, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 341, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec7ac000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27012, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 27012, PROT_READ, MAP_SHARED, 3, 0) = 0x7f1fec7a5000
+25058 close(3)                          = 0
+25058 futex(0x7f1fec78772c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec7a4000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=52, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 52, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec7a3000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=165, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 165, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec7a2000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec7a1000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec7a0000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=70, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 70, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec79f000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=294, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 294, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec79e000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=2586930, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 2586930, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec200000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=3416, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 3416, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec79d000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=58, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 58, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec79c000
+25058 close(3)                          = 0
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+25058 openat(AT_FDCWD, "/usr/lib/locale/ru_RU.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+25058 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=357584, ...}, AT_EMPTY_PATH) = 0
+25058 mmap(NULL, 357584, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1fec552000
+25058 close(3)                          = 0
+25058 uname({sysname="Linux", nodename="RDSU", ...}) = 0
+25058 newfstatat(1, "", {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}, AT_EMPTY_PATH) = 0
+25058 write(1, "Linux\n", 6)            = 6
+25058 close(1)                          = 0
+25058 close(2)                          = 0
+25058 exit_group(0)                     = ?
+25058 +++ exited with 0 +++

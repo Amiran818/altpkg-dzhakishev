@@ -1,0 +1,2 @@
+25058 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=25059, si_uid=1000, si_status=0, si_utime=0, si_stime=0}
+25058 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=25062, si_uid=1000, si_status=0, si_utime=0, si_stime=1 

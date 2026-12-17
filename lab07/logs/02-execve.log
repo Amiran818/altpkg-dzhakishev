@@ -1,0 +1,9 @@
+25068 execve("/usr/bin/sh", ["sh", "-c", "ls /usr | wc -l; date +%Y > /dev"...], 0x7ffd2e6aef28 /* 61 vars */) = 0
+25070 execve("/usr/bin/wc", ["wc", "-l"], 0x561ed8ac78a0 /* 61 vars */) = 0
+25069 execve("/usr/bin/ls", ["ls", "/usr"], 0x561ed8ac78a0 /* 61 vars */) = 0
+25069 +++ exited with 0 +++
+25070 +++ exited with 0 +++
+25072 execve("/usr/bin/date", ["date", "+%Y"], 0x561ed8ac78a0 /* 61 vars */) = 0
+25072 +++ exited with 0 +++
+25068 execve("/usr/bin/uname", ["uname", "-s"], 0x561ed8acb620 /* 61 vars */) = 0
+25068 +++ exited with 0 +++
