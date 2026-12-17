@@ -1,0 +1,12 @@
+[master (root-commit) 54b7616] 1.0-alt1
+ 10 files changed, 396 insertions(+)
+ create mode 100644 .gear/rules
+ create mode 100644 Makefile
+ create mode 100644 dzgrep.c
+ create mode 100644 dzhakishev-regex.spec
+ create mode 100644 dzsubst.c
+ create mode 100644 rx.c
+ create mode 100644 rx.h
+ create mode 100644 tests/data.txt
+ create mode 100644 tests/grep-cases.txt
+ create mode 100644 tests/subst-cases.txt

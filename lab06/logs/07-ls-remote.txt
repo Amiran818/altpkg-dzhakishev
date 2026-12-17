@@ -1,0 +1,4 @@
+a93da3a05a0a6fcc7c9f2f385f5f33c51d9f4704	HEAD
+a93da3a05a0a6fcc7c9f2f385f5f33c51d9f4704	refs/heads/master
+c90204459fbe6839647e86a368f175e70a1c0996	refs/tags/1.0-alt1
+a93da3a05a0a6fcc7c9f2f385f5f33c51d9f4704	refs/tags/1.0-alt1^{}

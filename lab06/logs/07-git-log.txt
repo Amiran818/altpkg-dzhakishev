@@ -1,0 +1,4 @@
+Amir Dzhakishev <dzhakishev@altlinux.org>
+1.0-alt1
+- Initial build
+

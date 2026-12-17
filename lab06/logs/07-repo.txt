@@ -1,0 +1,2 @@
+dzhakishev-regex-1.0-alt1.x86_64.rpm
+dzhakishev-regex-debuginfo-1.0-alt1.x86_64.rpm

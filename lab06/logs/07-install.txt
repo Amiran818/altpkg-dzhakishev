@@ -1,0 +1,2 @@
+<13>Dec 17 13:57:42 rpm: dzhakishev-regex-1.0-alt1 1797515703 installed
+dzhakishev-regex-1.0-alt1.x86_64

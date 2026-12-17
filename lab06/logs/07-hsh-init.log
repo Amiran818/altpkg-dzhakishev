@@ -1,0 +1,11 @@
+<86>Dec 17 13:57:07 userdel[19519]: delete user 'rooter'
+<86>Dec 17 13:57:07 userdel[19519]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 17 13:57:07 groupadd[19527]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 17 13:57:07 groupadd[19527]: group added to /etc/gshadow: name=rooter
+<86>Dec 17 13:57:07 groupadd[19527]: new group: name=rooter, GID=1003
+<86>Dec 17 13:57:07 useradd[19533]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 17 13:57:07 userdel[19543]: delete user 'builder'
+<86>Dec 17 13:57:08 groupadd[19550]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 17 13:57:08 groupadd[19550]: group added to /etc/gshadow: name=builder
+<86>Dec 17 13:57:08 groupadd[19550]: new group: name=builder, GID=1004
+<86>Dec 17 13:57:08 useradd[19556]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none

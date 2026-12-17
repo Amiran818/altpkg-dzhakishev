@@ -1,0 +1,2 @@
+/usr/bin/dzgrep
+/usr/bin/dzsubst
