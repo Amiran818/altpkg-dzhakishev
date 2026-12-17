@@ -24,10 +24,13 @@ dzgrep-nocheck: dzgrep.c rx.c rx.h
 	$(CC) $(CFLAGS) -DNOCHECK -o $@ dzgrep.c rx.c
 
 # сравнение со штатными утилитами: dzgrep - с grep -E, dzsubst - с sed -E
+# (через файлы, а не <(...): в hasher без /proc нет /dev/fd)
 check: $(PROGS)
 	@n=0; while IFS= read -r re; do \
 	    n=$$((n + 1)); \
-	    diff <(grep -E -- "$$re" $(DATA)) <(./dzgrep -- "$$re" < $(DATA)) \
+	    grep -E -- "$$re" $(DATA) > check-grep.out; \
+	    ./dzgrep -- "$$re" < $(DATA) > check-dzgrep.out; \
+	    diff check-grep.out check-dzgrep.out \
 	        || { echo "FAIL grep: $$re"; exit 1; }; \
 	done < $(TESTDIR)/grep-cases.txt; echo "dzgrep:  $$n выражений совпадают с grep -E"
 	@n=0; while IFS=$$'\t' read -r kind re rep str; do \
@@ -48,6 +51,6 @@ install: $(PROGS)
 	install -m 755 $(PROGS) $(DESTDIR)$(BINDIR)/
 
 clean:
-	rm -f *.o $(PROGS) dzgrep-leak dzgrep-nocheck
+	rm -f *.o $(PROGS) dzgrep-leak dzgrep-nocheck check-*.out
 
 .PHONY: all check install clean
