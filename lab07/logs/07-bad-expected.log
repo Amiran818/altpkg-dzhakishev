@@ -1,0 +1,94 @@
+<86>Dec 17 14:33:20 userdel[19264]: delete user 'rooter'
+<86>Dec 17 14:33:20 userdel[19264]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 17 14:33:20 groupadd[19271]: group added to /etc/group: name=rooter, GID=1001
+<86>Dec 17 14:33:20 groupadd[19271]: group added to /etc/gshadow: name=rooter
+<86>Dec 17 14:33:20 groupadd[19271]: new group: name=rooter, GID=1001
+<86>Dec 17 14:33:20 useradd[19277]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Dec 17 14:33:20 userdel[19288]: delete user 'builder'
+<86>Dec 17 14:33:20 userdel[19288]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 17 14:33:21 groupadd[19295]: group added to /etc/group: name=builder, GID=1002
+<86>Dec 17 14:33:21 groupadd[19295]: group added to /etc/gshadow: name=builder
+<86>Dec 17 14:33:21 groupadd[19295]: new group: name=builder, GID=1002
+<86>Dec 17 14:33:21 useradd[19301]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+<13>Dec 17 14:33:26 rpmi: strace-7.0-alt1 p11+416538.100.1.1 1777310083 installed
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/dzhakishev-mvfile-1.0-alt1.src.rpm (w1.gzdio)
+Installing dzhakishev-mvfile-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.rn2kw8
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf dzhakishev-mvfile-1.0
++ echo 'Source #0 (dzhakishev-mvfile-1.0.tar):'
+Source #0 (dzhakishev-mvfile-1.0.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/dzhakishev-mvfile-1.0.tar
++ cd dzhakishev-mvfile-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.yg5xQv
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd dzhakishev-mvfile-1.0
++ make -j2
+make: Entering directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
+cc -O2 -g -Wall -Wextra    mvfile.c   -o mvfile
+make: Leaving directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
+cc -O2 -g -Wall -Wextra    fops.c   -o fops
+make: Leaving directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.ICzMio
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/dzhakishev-mvfile-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/dzhakishev-mvfile-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ cd dzhakishev-mvfile-1.0
++ make install DESTDIR=/usr/src/tmp/dzhakishev-mvfile-buildroot BINDIR=/usr/bin
+make: Entering directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
+install -d /usr/src/tmp/dzhakishev-mvfile-buildroot/usr/bin
+install -m 755 mvfile fops /usr/src/tmp/dzhakishev-mvfile-buildroot/usr/bin/
+make: Leaving directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/dzhakishev-mvfile-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/dzhakishev-mvfile-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/dzhakishev-mvfile-buildroot/ (default)
+Compressing files in /usr/src/tmp/dzhakishev-mvfile-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/dzhakishev-mvfile-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/dzhakishev-mvfile-buildroot
+Executing(%check): /bin/sh -e /usr/src/tmp/rpmb-tmp.Ae2Niz
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd dzhakishev-mvfile-1.0
++ make check faultcheck
+make: Entering directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
+PASS fops: без внедрения
+PASS fops: ошибка read
+--- tests/fops-signals.txt	2026-12-17 14:30:38.000000000 +0000
++++ t-signals.out	2026-12-17 14:33:31.282232095 +0000
+@@ -1,5 +1,5 @@
+ 1: fops-1.tmp written and read back
+-SIGUSR1: operation 9 in progress
++SIGUSR1: operation 2 in progress
+ 2: fops-2.tmp written and read back
+ SIGUSR2: 1 of 3
+ 3: short read: 0 of 9 bytes
+make: *** [Makefile:29: check] Error 1
+make: Leaving directory '/usr/src/RPM/BUILD/dzhakishev-mvfile-1.0'
+error: Bad exit status from /usr/src/tmp/rpmb-tmp.Ae2Niz (%check)
+
+
+RPM build errors:
+    Bad exit status from /usr/src/tmp/rpmb-tmp.Ae2Niz (%check)
+Command exited with non-zero status 1
+0.78user 0.51system 0:01.16elapsed 111%CPU (0avgtext+0avgdata 28624maxresident)k
+13480inputs+1160outputs (39major+80490minor)pagefaults 0swaps
+hsh-rebuild: rebuild of `pkg.tar' failed.

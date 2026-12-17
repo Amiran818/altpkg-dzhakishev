@@ -1,0 +1,4 @@
+PASS fops: без внедрения
+PASS fops: ошибка read
+PASS fops: retval и сигналы
+PASS fops: без обработчика сигнала

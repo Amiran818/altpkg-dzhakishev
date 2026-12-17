@@ -1,0 +1,12 @@
+01 нет параметров: rc=1 src=yes dst=no | usage: mvfile SOURCE TARGET
+02 нет исходного файла: rc=2 src=no dst=no | mvfile: open src.txt: No such file or directory
+03 нет прав на чтение: rc=2 src=yes dst=no | mvfile: open src.txt: Permission denied
+04 нет прав на запись в каталог: rc=3 src=yes dst=no | mvfile: open out/dst.txt: Permission denied
+05 успешный перенос: rc=0 src=no dst=yes data=same | 
+06 целевой файл существует: rc=0 src=no dst=yes data=same | 
+07 ошибка read (EIO): rc=4 src=yes dst=no | mvfile: read src.txt: Input/output error
+08 ошибка write (ENOSPC): rc=5 src=yes dst=no | mvfile: write out/dst.txt: No space left on device
+09 ошибка close (EIO): rc=6 src=yes dst=no | mvfile: close out/dst.txt: Input/output error
+10 неполное чтение (read=0): rc=8 src=yes dst=no | mvfile: src.txt: read 4096 of 18338 bytes
+11 ошибка unlink (EACCES): rc=7 src=yes dst=yes data=same | mvfile: unlink src.txt: Permission denied
+12 unlink запрещён nodelete.so: rc=7 src=yes dst=yes data=same | mvfile: unlink src.txt: Operation not permitted
