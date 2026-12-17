@@ -35,3 +35,7 @@ lab05/sources/bug
 lab05/sources/bug-fixed
 lab05/sources/*.so
 lab05/sources/*.out
+# продукты сборки lab06
+lab06/sources/dzgrep
+lab06/sources/dzgrep-*
+lab06/sources/dzsubst
