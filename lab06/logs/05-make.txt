@@ -1,0 +1,5 @@
+cc -O2 -g -Wall -Wextra   -c -o dzgrep.o dzgrep.c
+cc -O2 -g -Wall -Wextra   -c -o rx.o rx.c
+cc   dzgrep.o rx.o   -o dzgrep
+cc -O2 -g -Wall -Wextra   -c -o dzsubst.o dzsubst.c
+cc   dzsubst.o rx.o   -o dzsubst

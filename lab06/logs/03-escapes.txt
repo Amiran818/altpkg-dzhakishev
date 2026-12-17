@@ -1,0 +1,13 @@
+shell command    argument  bytes
+bash  echo       'a\\b'    a \ \ b \n
+bash  echo       "a\\b"    a \ b \n
+bash  echo       a\\b      a \ b \n
+bash  /bin/echo  'a\\b'    a \ \ b \n
+bash  /bin/echo  "a\\b"    a \ b \n
+bash  /bin/echo  a\\b      a \ b \n
+zsh   echo       'a\\b'    a \ b \n
+zsh   echo       "a\\b"    a \b \n
+zsh   echo       a\\b      a \b \n
+zsh   /bin/echo  'a\\b'    a \ \ b \n
+zsh   /bin/echo  "a\\b"    a \ b \n
+zsh   /bin/echo  a\\b      a \ b \n

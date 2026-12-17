@@ -1,0 +1,4 @@
+BRE ab+c: 0
+ERE ab+c: 1
+BRE b\{2\}: 1
+ERE b\{2\}: 0

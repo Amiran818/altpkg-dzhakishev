@@ -1,0 +1,12 @@
+0:abc
+4:abbc
+9:abbbc
+15:ac
+[abc] abbc abbbc ac
+[xx]axxx
+0:xx
+3:xxx
+POSIX:
+0:ab
+Perl:
+0:a

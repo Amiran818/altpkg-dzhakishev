@@ -1,0 +1,11 @@
+== dzgrep
+==8361== HEAP SUMMARY:
+==8361==     in use at exit: 0 bytes in 0 blocks
+==8361==   total heap usage: 509 allocs, 509 frees, 47,197 bytes allocated
+==8361== All heap blocks were freed -- no leaks are possible
+== dzgrep-leak
+==8365== HEAP SUMMARY:
+==8365==     in use at exit: 2,400,000 bytes in 20,000 blocks
+==8365==   total heap usage: 20,509 allocs, 509 frees, 2,447,197 bytes allocated
+==8365== 2,400,000 bytes in 20,000 blocks are definitely lost in loss record 1 of 1
+==8365==    definitely lost: 2,400,000 bytes in 20,000 blocks
