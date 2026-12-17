@@ -1,0 +1,16 @@
+time(nil)                                        = 1797517203
+getpid()                                         = 5261
+srand(1798791827)                                = <void>
+__printf_chk(2, '%')                             = 4
+rand()                                           = 215678529
+__printf_chk(2, ' ')                             = 3
+rand()                                           = 189929844
+__printf_chk(2, ' ')                             = 3
+rand()                                           = 539336924
+__printf_chk(2, ' ')                             = 3
+rand()                                           = 1359293963
+__printf_chk(2, ' ')                             = 3
+rand()                                           = 1444674577
+__printf_chk(2, ' ')                             = 3
+putc(10, { -72537980, 'l', 'l', 'l', 'l', '\0', '\0', 'l', '\0', nil, nil, nil, nil, { -72540024, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, 0, 0, -1, 0, '\0', [ '\0' ], 0x7fcbe35a6720, -1, nil, {  }, nil, nil, 0, 0, [ '\0', '\0', '\0', '\0'... ] }, 1, 0, -1, 0, '\0', [ '\0' ], 0x7fcbe35a6710, -1, nil, {  }, nil, nil, 0, -1, [ '\0', '\0', '\0', '\0'... ] }) = 10
++++ exited (status 0) +++

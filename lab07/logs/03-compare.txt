@@ -1,0 +1,5 @@
+ltrace: time=1 getpid=1 rand=5 printf=6 putc=1
+getpid()                                = 5311
+getrandom("\x8c\x46\xed\xa2\x19\x3a\xd9\xc4", 8, GRND_NONBLOCK) = 8
+write(1, "sys: 96 81 34 86 59\n", 20)   = 20
++++ exited with 0 +++

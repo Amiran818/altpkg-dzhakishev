@@ -1,0 +1,6 @@
+getrandom("\x65\xa1\x24\xa1\x44\x32\x5a\xb5", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x564417d48000
+brk(0x564417d69000)                     = 0x564417d69000
+write(1, "sys: 88 41 7 51 80\n", 19)    = 19
+exit_group(0)                           = ?
++++ exited with 0 +++

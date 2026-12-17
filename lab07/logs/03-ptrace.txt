@@ -1,0 +1,4 @@
+ptrace_scope = 1
+strace: attach: ptrace(PTRACE_SEIZE, 5763): Операция не позволена
+strace: код 1
+ptrace: Операция не позволена.

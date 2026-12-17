@@ -1,0 +1,2 @@
+Couldn't find .dynsym or .dynstr in "/proc/5273/exe"
+static: 13 61 60 86 8
