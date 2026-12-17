@@ -1,0 +1,10 @@
+1: fops-1.tmp written and read back
+SIGUSR1: operation 2 in progress
+2: fops-2.tmp written and read back
+SIGUSR2: 1 of 3
+3: short read: 0 of 9 bytes
+SIGUSR2: 2 of 3
+4: fops-4.tmp written and read back
+SIGUSR2: 3 of 3
+stop by SIGUSR2
+exit 3

@@ -1,0 +1,6 @@
+1: fops-1.tmp written and read back
+2: fops-2.tmp written and read back
+3: fops-3.tmp written and read back
+4: fops-4.tmp written and read back
+5: fops-5.tmp written and read back
+done: 5 operations
