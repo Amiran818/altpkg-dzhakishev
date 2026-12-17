@@ -1,0 +1,21 @@
+alpha beta gamma
+abc abbc abbbc ac
+count = 42;
+value_1 = 007 + x2;
+_tmp9 = 100500
+2nd_var is not an identifier
+banana bandana
+the the quick fox
+hello hello world
+error: file not found
+ERROR: disk is full
+warning: unused variable 'x'
+Мама мыла раму
+Привет мир 2026
+path=/usr/lib/libz.so.1
+mail: dzhakishev@altlinux.org
+date 2026-11-25 version 1.10.3
+
+12345
+abab cdcd efef
+x = y + z

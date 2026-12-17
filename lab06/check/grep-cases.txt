@@ -1,0 +1,10 @@
+^[A-Za-z_][A-Za-z0-9_]* =
+[0-9]+
+^[0-9]+$
+(the|hello) \1
+^$
+error|ERROR
+b(an)+a
+ab{2,3}c
+[[:upper:]]{3,}
+^(ab|cd|ef)+
