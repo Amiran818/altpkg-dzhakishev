@@ -1,0 +1,7 @@
+Hello, world!
+This program demonstrates message translation.
+Counting files in the basket:
+1 file(s) found
+2 file(s) found
+3 file(s) found
+Done.

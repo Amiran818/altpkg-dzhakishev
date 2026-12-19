@@ -1,0 +1,6 @@
+#| msgid "This program demonstrates message translation.\n"
+msgid "This program demonstrates the translation of messages.\n"
+msgid "Have a nice day!\n"
+msgstr ""
+#~ msgid "Done.\n"
+#~ msgstr "Готово.\n"

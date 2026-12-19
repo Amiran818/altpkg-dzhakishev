@@ -1,0 +1,17 @@
+== LC_COLLATE=C
+A B C _c a b е ж ё 
+== LC_COLLATE=ru_RU.UTF-8
+a A b B _c C е ё ж 
+== LC_TIME=C
+Sat Dec 19 23:05:00 2026 | Saturday 12/19/26
+== LC_TIME=ru_RU.UTF-8
+Сб 19 дек 2026 23:05:00 | Суббота 19.12.2026
+== LC_TIME=de_DE.UTF-8
+Sa 19 Dez 2026 23:05:00 MSK | Samstag 19.12.2026
+== LC_NUMERIC=C
+1234.50 1234567
+/usr/bin/printf: «1234,5»: значение преобразовано не полностью
+1234.00
+== LC_NUMERIC=ru_RU.UTF-8
+1234,50 1 234 567
+1234,50

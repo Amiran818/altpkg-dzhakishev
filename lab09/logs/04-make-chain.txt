@@ -1,0 +1,8 @@
+cc -DPACKAGE='"dzhello"' -DLOCALEDIR='"/home/user/lab09-work/altpkg-dzhakishev/lab09/locale"' -O2 -Wall -o src/dzhello src/dzhello.c
+xgettext --keyword=_ --add-comments=TRANSLATORS --from-code=UTF-8 --package-name=dzhello --package-version=1.0 --msgid-bugs-address=dzhakishev@altlinux.org -o po/dzhello.pot src/dzhello.c
+msgmerge --update --previous --backup=none po/ru.po po/dzhello.pot
+. завершено.
+touch po/ru.po
+mkdir -p /home/user/lab09-work/altpkg-dzhakishev/lab09/locale/ru/LC_MESSAGES
+msgfmt --check --statistics -o /home/user/lab09-work/altpkg-dzhakishev/lab09/locale/ru/LC_MESSAGES/dzhello.mo po/ru.po
+5 переведённых сообщений.

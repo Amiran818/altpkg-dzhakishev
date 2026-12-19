@@ -1,0 +1,10 @@
+#. TRANSLATORS: %d is the number of files
+#: src/dzhello.c:44
+#, fuzzy, c-format
+#| msgid "%d file(s) found\n"
+msgid "%d file found\n"
+msgid_plural "%d files found\n"
+msgstr[0] "найдено файлов: %d\n"
+msgstr[1] "найдено файлов: %d\n"
+msgstr[2] "найдено файлов: %d\n"
+

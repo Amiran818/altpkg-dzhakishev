@@ -1,0 +1,5 @@
+Привет, мир!
+This program demonstrates the translation of messages.
+Подсчёт файлов в корзине:
+найдено файлов: 2
+Have a nice day!
