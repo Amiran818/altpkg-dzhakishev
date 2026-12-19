@@ -5,6 +5,7 @@ AC_PREREQ([2.71])
 AC_INIT([keyscan], [1.0], [dzhakishev@altlinux.org])
 AC_CONFIG_SRCDIR([keyscan.c])
 AC_CONFIG_HEADERS([config.h])
+AM_INIT_AUTOMAKE([foreign -Wall])
 
 # Checks for programs.
 AC_PROG_CC
