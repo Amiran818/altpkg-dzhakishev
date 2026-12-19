@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dzhello 1.0\n"
 "Report-Msgid-Bugs-To: dzhakishev@altlinux.org\n"
-"POT-Creation-Date: 2026-12-19 23:06+0300\n"
+"POT-Creation-Date: 2026-12-19 23:07+0300\n"
 "PO-Revision-Date: 2026-12-19 23:10+0300\n"
 "Last-Translator: Amir Dzhakishev <dzhakishev@altlinux.org>\n"
 "Language-Team: Russian\n"
@@ -36,8 +36,11 @@ msgstr "Подсчёт файлов в корзине:\n"
 #. TRANSLATORS: %d is the number of files
 #: src/dzhello.c:44
 #, c-format
-msgid "%d file(s) found\n"
-msgstr "найдено файлов: %d\n"
+msgid "%d file found\n"
+msgid_plural "%d files found\n"
+msgstr[0] "найден %d файл\n"
+msgstr[1] "найдено %d файла\n"
+msgstr[2] "найдено %d файлов\n"
 
 #. TRANSLATORS: farewell printed at the end
 #: src/dzhello.c:48

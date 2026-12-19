@@ -41,7 +41,7 @@ int main(int argc, char *argv[])
     for (i = 1; i < argc || (argc == 1 && i <= 3); i++) {
         n = argc > 1 ? atoi(argv[i]) : i;
         /* TRANSLATORS: %d is the number of files */
-        printf(_("%d file(s) found\n"), n);
+        printf(ngettext("%d file found\n", "%d files found\n", n), n);
     }
 
     /* TRANSLATORS: farewell printed at the end */
