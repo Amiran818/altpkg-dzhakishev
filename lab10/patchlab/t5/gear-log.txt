@@ -1,0 +1,4 @@
+d8f619a 1.0-alt2: патч --version, %autopatch -p1
+44fb2c7 gear: сохранён тег v1.0
+81faa5d spec и правила gear для dzhakishev-greet 1.0-alt1
+65737f9 greet 1.0 (исходные тексты автора)

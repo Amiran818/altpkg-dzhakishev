@@ -1,0 +1,75 @@
+<86>Dec 19 20:49:22 userdel[212459]: delete user 'rooter'
+<86>Dec 19 20:49:22 groupadd[212466]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 19 20:49:22 groupadd[212466]: group added to /etc/gshadow: name=rooter
+<86>Dec 19 20:49:22 groupadd[212466]: new group: name=rooter, GID=1003
+<86>Dec 19 20:49:22 useradd[212472]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 19 20:49:22 userdel[212482]: delete user 'builder'
+<86>Dec 19 20:49:22 userdel[212482]: removed group 'builder' owned by 'builder'
+<86>Dec 19 20:49:22 userdel[212482]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 19 20:49:22 groupadd[212490]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 19 20:49:22 groupadd[212490]: group added to /etc/gshadow: name=builder
+<86>Dec 19 20:49:22 groupadd[212490]: new group: name=builder, GID=1004
+<86>Dec 19 20:49:22 useradd[212496]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/dzhakishev-greet-1.0-alt2.src.rpm (w1.gzdio)
+Installing dzhakishev-greet-1.0-alt2.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.oh87tC
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf dzhakishev-greet-1.0
++ echo 'Source #0 (dzhakishev-greet-1.0.tar):'
+Source #0 (dzhakishev-greet-1.0.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/dzhakishev-greet-1.0.tar
++ cd dzhakishev-greet-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ echo 'Patch #0 (greet-1.0-version.patch):'
+Patch #0 (greet-1.0-version.patch):
++ /usr/bin/patch -p0
+can't find file to patch at input line 11
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+| Makefile  |  4 +++-
+| greet.1   | 14 ++++++++++++++
+| greet.c   |  8 +++++++-
+| version.h |  6 ++++++
+| 4 files changed, 30 insertions(+), 2 deletions(-)
+|
+|diff --git a/Makefile b/Makefile
+|index 2abf4f8..462e5b0 100644
+|--- a/Makefile
+|+++ b/Makefile
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+patching file b/greet.1
+can't find file to patch at input line 53
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/greet.c b/greet.c
+|index ca1a905..0b32dbd 100644
+|--- a/greet.c
+|+++ b/greet.c
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+3 out of 3 hunks ignored
+patching file b/version.h
+error: Bad exit status from /usr/src/tmp/rpmb-tmp.oh87tC (%prep)
+
+
+RPM build errors:
+    Bad exit status from /usr/src/tmp/rpmb-tmp.oh87tC (%prep)
+Command exited with non-zero status 1
+0.04user 0.03system 0:00.08elapsed 96%CPU (0avgtext+0avgdata 4320maxresident)k
+0inputs+104outputs (0major+3674minor)pagefaults 0swaps
+hsh-rebuild: rebuild of `pkg.tar' failed.

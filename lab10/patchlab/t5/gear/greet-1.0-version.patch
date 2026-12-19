@@ -1,0 +1,93 @@
+ Makefile  |  4 +++-
+ greet.1   | 14 ++++++++++++++
+ greet.c   |  8 +++++++-
+ version.h |  6 ++++++
+ 4 files changed, 30 insertions(+), 2 deletions(-)
+
+diff --git a/Makefile b/Makefile
+index 2abf4f8..462e5b0 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,14 +1,16 @@
+ CC ?= cc
+ CFLAGS ?= -O2 -Wall
+ PREFIX ?= /usr/local
++MANDIR ?= $(PREFIX)/share/man
+ 
+ all: greet
+ 
+-greet: greet.c
++greet: greet.c version.h
+ 	$(CC) $(CFLAGS) -o $@ greet.c
+ 
+ install: greet
+ 	install -D -m 755 greet $(DESTDIR)$(PREFIX)/bin/greet
++	install -D -m 644 greet.1 $(DESTDIR)$(MANDIR)/man1/greet.1
+ 
+ clean:
+ 	rm -f greet
+diff --git a/greet.1 b/greet.1
+new file mode 100644
+index 0000000..c4a3345
+--- /dev/null
++++ b/greet.1
+@@ -0,0 +1,14 @@
++.TH GREET 1 "December 2026" "greet 1.0"
++.SH NAME
++greet \- print a greeting for every name
++.SH SYNOPSIS
++.B greet
++.I NAME...
++.br
++.B greet \-\-version
++.SH DESCRIPTION
++.B greet
++prints the line "Hello, NAME!" for every argument.
++With \fB\-\-version\fR it prints the program version.
++.SH EXIT STATUS
++0 on success, 1 if no names are given.
+diff --git a/greet.c b/greet.c
+index ca1a905..0b32dbd 100644
+--- a/greet.c
++++ b/greet.c
+@@ -5,6 +5,8 @@
+ #include <stdio.h>
+ #include <string.h>
+ 
++#include "version.h"
++
+ #define GREETING "Hello"
+ #define MAX_NAME 32
+ 
+@@ -21,7 +23,7 @@ static void greet(const char *name)
+ /* Печатает краткую справку. */
+ static void usage(const char *prog)
+ {
+-	fprintf(stderr, "usage: %s NAME...\n", prog);
++	fprintf(stderr, "usage: %s NAME... | --version\n", prog);
+ }
+ 
+ /*
+@@ -32,6 +34,10 @@ int main(int argc, char *argv[])
+ {
+ 	int i;
+ 
++	if (argc == 2 && strcmp(argv[1], "--version") == 0) {
++		printf("greet %s\n", GREET_VERSION);
++		return 0;
++	}
+ 	if (argc < 2) {
+ 		usage(argv[0]);
+ 		return 1;
+diff --git a/version.h b/version.h
+new file mode 100644
+index 0000000..063b55a
+--- /dev/null
++++ b/version.h
+@@ -0,0 +1,6 @@
++#ifndef GREET_VERSION_H
++#define GREET_VERSION_H
++
++#define GREET_VERSION "1.0"
++
++#endif
