@@ -1,0 +1,19 @@
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- orig/greet.c	2026-12-19 23:42:00.849034753 +0300
+|+++ new/greet.c	2026-12-19 23:42:00.869036753 +0300
+--------------------------
+patching file greet.c
+Using Plan A...
+Hunk #1 succeeded at 13.
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- orig/Makefile	2026-12-19 23:42:00.849034753 +0300
+|+++ new/Makefile	2026-12-19 23:42:00.876037452 +0300
+--------------------------
+patching file Makefile
+Using Plan A...
+Hunk #1 succeeded at 1.
+done

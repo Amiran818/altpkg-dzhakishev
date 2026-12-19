@@ -1,0 +1,9 @@
+--- orig/Makefile	2026-12-19 23:42:00.849034753 +0300
++++ new/Makefile	2026-12-19 23:42:00.876037452 +0300
+@@ -1,5 +1,5 @@
+ CC ?= cc
+-CFLAGS ?= -O2 -Wall
++CFLAGS ?= -O2 -Wall -Wextra
+ PREFIX ?= /usr/local
+ 
+ all: greet

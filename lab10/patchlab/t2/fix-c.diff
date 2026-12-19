@@ -1,0 +1,12 @@
+--- orig/greet.c	2026-12-19 23:42:00.849034753 +0300
++++ new/greet.c	2026-12-19 23:42:00.869036753 +0300
+@@ -13,8 +13,7 @@
+ {
+ 	char buf[MAX_NAME];
+ 
+-	strncpy(buf, name, sizeof(buf) - 1);
+-	buf[sizeof(buf) - 1] = '\0';
++	snprintf(buf, sizeof(buf), "%s", name);
+ 	printf("%s, %s!\n", GREETING, buf);
+ }
+ 
