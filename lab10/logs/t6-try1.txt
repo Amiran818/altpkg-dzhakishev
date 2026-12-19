@@ -1,0 +1,19 @@
+| For compilation info please refer to the boxes compilation FAQ
+| at https://boxes.thomasjensen.com/faq.html#q5
+mkdir out
+sed -e 's/--BVERSION--/2.3.2/; s/--GLOBALCONF--/\/usr\/share\/boxes/' src/boxes.in.h > out/boxes.h
+sed -e 's/--BVERSION--/2.3.2/; s/--GLOBALCONF--/\/usr\/share\/boxes/' doc/boxes.1.in > doc/boxes.1
+make -C src BOXES_PLATFORM=unix LEX=flex YACC=bison build
+make[1]: Entering directory '/usr/src/boxes-2.3.2/src'
+echo parser.o lex.yy.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o > ../out/modules.txt
+make -C ../out -f ../src/Makefile BOXES_PLATFORM=unix ALL_OBJ="parser.o lex.yy.o boxes.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o" STRIP=true \
+    CFLAGS_ADDTL="-O " flags_unix boxes
+make[2]: Entering directory '/usr/src/boxes-2.3.2/out'
+echo parser.o lex.yy.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o > ../out/modules.txt
+make[2]: flex: No such file or directory
+make[2]: *** [../src/Makefile:118: lex.yy.h] Error 127
+flex --header-file=lex.yy.h ../src/lexer.l
+make[2]: Leaving directory '/usr/src/boxes-2.3.2/out'
+make[1]: *** [Makefile:52: build] Error 2
+make[1]: Leaving directory '/usr/src/boxes-2.3.2/src'
+make: *** [Makefile:85: build] Error 2

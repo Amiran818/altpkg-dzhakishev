@@ -1,0 +1,150 @@
+$ apt-cache search -n boxes
+Inventor - SGI Open Inventor (TM)
+basqet - Basqet - Notes and Data in Baskets
+berusky - Berusky, 2D logic game
+calf - Audio plugins pack
+calf-gui - JACK wrapper for Calf plugins
+calf-plugins - Calf plugins in LV2 format
+claws-mail-plugin-mailmbox - This plugin handles mailboxes in mbox format
+courier-imap - IMAP/POP3 server with Maildir support
+dialog - A utility for creating TTY dialog boxes
+dovecot - Dovecot secure IMAP/POP3 server
+libbeidpkcs11-bin - helper programs for libbeidpkcs11
+epstool - Working with EPS bounding boxes and preview images
+flatpak-spawn - Command-line frontend for the org.freedesktop.Flatpak service
+flatpak-xdg-utils - Command-line tools for use inside Flatpak sandboxes
+freeradius - High-performance and highly configurable free RADIUS server
+ganv-tests - Tests for libganv
+libganv - Interactive Gtk widget for interactive "boxes and lines" or graph-like environments
+libganv-devel - Development files of libganv
+gkrellm - Multiple stacked system monitors
+gkrellm-mailwatch - GKrellM mailwatch plugin
+gnome-boxes - A GNOME 3 application to access virtual systems
+gnustep-Graphos - Vector editor for GNUstep
+grass - Geographic Resources Analysis Support System
+gts - GNU Triangulated Surface Library
+libgts - Shared library of GNU Triangulated Surface Library
+libgts-devel - Development files of GNU Triangulated Surface Library
+imapfilter - mail filtering utility
+isync - Utility to synchronize IMAP mailboxes with local maildir folders
+kde5-basket - multi-purpose note-taking application
+kdialog - Utility to display GUI dialog boxes from shell scripts
+kf5-kirigami - A QtQuick based components set
+kf6-kirigami - A QtQuick based components set
+kontainer - A Kirigami Distrobox GUI
+latte-dock - Latte is a dock based on plasma frameworks
+lazarus - Lazarus Component Library and IDE
+libetpan - This mail library  provide a portable, efficient middleware for different kinds of mail access
+libflowcanvas - A canvas widget for graph-like interfaces
+libglui - GL User Interface Library
+libglui-demos - GLUI Demos
+libglui-devel - GLUI User Interface Library Development Files
+libglui-devel-static - GLUI User Interface Library Development Files
+libmatchbox - Libraries for the Matchbox Desktop
+libmatchbox-devel - Header files for libmatchbox
+libnjb - A software library for talking to the Creative Nomad Jukeboxes and Dell DJs
+libwfmath - WorldForge client math libraries
+lockfile-progs - Programs for locking and unlocking files and mailboxes
+mailutils-imap4d - GNU Mailutils: IMAP4 daemon.
+mailutils-pop3d - GNU Mailutils: POP3 daemon.
+matchbox-window-manager - Window manager for the Matchbox Desktop
+matchbox-window-manager-light - Standalone Matchbox Window manager for the installer or embedded use
+microsocks - Tiny SOCKS5 server
+mswatch - Watch mailstores for changes and initiate mailbox syncs
+mtx - SCSI Media Changer and Backup Device Control
+libnewt52 - Newt windowing toolkit development files library.
+newt52 - A development library for text mode user interfaces
+zenmap - The GTK+ frontend for Nmap
+obfs4 - The obfourscator, a pluggable transport for Tor
+ocaml-pp - An OCaml pretty-printing library
+octave-vibes - Interface to VIBes, Visualizer for Intervals and Boxes
+perl-MIME-Explode - Perl extension for explode MIME messages
+perl-Mail-Transport-Dbx - Parse Outlook Express mailboxes
+python3-module-urwid - Urwid is a console user interface library for Python.
+qgis-python - Python integration and plug-ins for Quantum GIS
+python3-module-spyder - The Scientific Python Development Environment (python package)
+vde2 - Virtual Distributed Ethernet
+vpcs - Virtual PC Simulator
+wol - The Wake On Lan client
+zenity - The GNOME port of dialog(1)
+claws-mail-plugin-mailmbox-debuginfo - This plugin handles mailboxes in mbox format (debug files)
+dialog-debuginfo - A utility for creating TTY dialog boxes (debug files)
+flatpak-xdg-utils-debuginfo - Command-line tools for use inside Flatpak sandboxes (debug files)
+libganv-debuginfo - Interactive Gtk widget for interactive "boxes and lines" or graph-like environments (debug files)
+gnome-boxes-debuginfo - A GNOME 3 application to access virtual systems (debug files)
+isync-debuginfo - Utility to synchronize IMAP mailboxes with local maildir folders (debug files)
+kdialog-debuginfo - Utility to display GUI dialog boxes from shell scripts (debug files)
+libnjb-debuginfo - A software library for talking to the Creative Nomad Jukeboxes and Dell DJs (debug files)
+lockfile-progs-debuginfo - Programs for locking and unlocking files and mailboxes (debug files)
+octave-vibes-debuginfo - Interface to VIBes, Visualizer for Intervals and Boxes (debug files)
+perl-Mail-Transport-Dbx-debuginfo - Parse Outlook Express mailboxes (debug files)
+i586-calf - Audio plugins pack
+i586-calf-plugins - Calf plugins in LV2 format
+i586-claws-mail-plugin-mailmbox - This plugin handles mailboxes in mbox format
+i586-dovecot - Dovecot secure IMAP/POP3 server
+i586-freeradius - High-performance and highly configurable free RADIUS server
+i586-gkrellm-mailwatch - GKrellM mailwatch plugin
+i586-gnome-boxes - A GNOME 3 application to access virtual systems
+i586-kde5-basket - multi-purpose note-taking application
+i586-kf5-kirigami - A QtQuick based components set
+i586-kf6-kirigami - A QtQuick based components set
+i586-libetpan - This mail library  provide a portable, efficient middleware for different kinds of mail access
+i586-libflowcanvas - A canvas widget for graph-like interfaces
+i586-libganv - Interactive Gtk widget for interactive "boxes and lines" or graph-like environments
+i586-libganv-devel - Development files of libganv
+i586-libglui - GL User Interface Library
+i586-libglui-devel - GLUI User Interface Library Development Files
+i586-libglui-devel-static - GLUI User Interface Library Development Files
+i586-libgts - Shared library of GNU Triangulated Surface Library
+i586-libgts-devel - Development files of GNU Triangulated Surface Library
+i586-libmatchbox - Libraries for the Matchbox Desktop
+i586-libmatchbox-devel - Header files for libmatchbox
+i586-libnewt52 - Newt windowing toolkit development files library.
+i586-libnjb - A software library for talking to the Creative Nomad Jukeboxes and Dell DJs
+i586-libwfmath - WorldForge client math libraries
+i586-perl-MIME-Explode - Perl extension for explode MIME messages
+i586-perl-Mail-Transport-Dbx - Parse Outlook Express mailboxes
+i586-python3-module-urwid - Urwid is a console user interface library for Python.
+i586-vde2 - Virtual Distributed Ethernet
+archivemail - Archive and compress old email
+berusky-data - A datafile for Berusky
+errands - Todo application for GNOME
+flowblade - Редактор нелинейного видео монтажа
+libganv-devel-docs - Documentation for libganv
+gem-actionmailbox - Ruby on Rails
+gem-tty-box - Draw various frames and boxes in your terminal window
+grepmail - Search mailboxes for a particular email
+libgts-devel-doc - Documentation for GNU Triangulated Surface Library
+guake - guake — выпадающий эмулятор терминала
+lutris - Manager for game installation and execution
+mailboxes-control - Mailboxes access facilities control
+mb2md - Converting Mbox mailboxes to Maildir format
+mediawiki-extensions-CharInsert - Create JavaScript character insert boxes
+python3-module-ocrfeeder - Supplemental module for OCRFeeder
+pear-HTML_QuickForm_advmultiselect - Element for HTML_QuickForm that emulate a multi-select
+pear-HTML_QuickForm_altselect - An alternative to HTML_QuickForm_select using radio buttons and checkboxes
+perl-App-Asciio - Plain ASCII diagram
+perl-B-Graph - Perl compiler backend to produce graphs of OP trees
+perl-HTML-Element-Extended - Perl extension for manipulating a table composed of HTML::Element style components
+perl-HTML-FillInForm - HTML::FillInForm - Populates HTML Forms with data
+perl-HTML-WikiConverter-TikiWiki - Convert HTML to TikiWiki markup
+perl-IMAP-Admin - Perl module for basic IMAP server administration
+perl-PostScript-Simple - Produce PostScript files from Perl
+plastex - Plastex - средство для обработки документов LaTex, написанное на Python
+policycoreutils-sandbox-x - SELinux sandbox utilities for X applications
+python3-module-amt - Tools for interacting with Intel's Active Management Technology
+python3-module-django-facebook-comments - Drop-in facebook comments for django
+python3-module-easygui - Python3 module for GUI programming
+python3-module-markdown-checklist - Python Markdown extension for task lists with checkboxes
+python3-module-weasyprint - WeasyPrint converts web documents to PDF
+rex - (R)?ex - Remote Execution Framework
+sat4j - A library of SAT solvers written in Java
+tcl-iwidgets - [incr Widgets] is an object-oriented mega-widget set based on [incr Tk]
+tcl-iwidgets-demos - A collection of programs to demonstrate the features of the [incr Widgets]
+texlive-collection-basic - TeX Live essential package
+texlive-dist - TeX Live distribution package
+python3-module-thonny - Supplemental module for thonny
+$ apt-cache show boxes
+W: Невозможно найти пакет boxes
+E: Не найдено ни одного пакета
+rc=100

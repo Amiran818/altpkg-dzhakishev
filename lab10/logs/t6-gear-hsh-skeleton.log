@@ -1,0 +1,176 @@
+<86>Dec 19 20:58:16 userdel[224196]: delete user 'rooter'
+<86>Dec 19 20:58:16 userdel[224196]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 19 20:58:16 groupadd[224203]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 19 20:58:16 groupadd[224203]: group added to /etc/gshadow: name=rooter
+<86>Dec 19 20:58:16 groupadd[224203]: new group: name=rooter, GID=1003
+<86>Dec 19 20:58:16 useradd[224210]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 19 20:58:16 userdel[224220]: delete user 'builder'
+<86>Dec 19 20:58:16 userdel[224220]: removed group 'builder' owned by 'builder'
+<86>Dec 19 20:58:16 userdel[224220]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 19 20:58:16 groupadd[224227]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 19 20:58:16 groupadd[224227]: group added to /etc/gshadow: name=builder
+<86>Dec 19 20:58:16 groupadd[224227]: new group: name=builder, GID=1004
+<86>Dec 19 20:58:16 useradd[224233]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+<13>Dec 19 20:58:21 rpmi: libncurses6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 19 20:58:21 rpmi: libtinfo-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 19 20:58:21 rpmi: libncurses-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 19 20:58:21 rpmi: libunistring-devel-0.9.10-alt1 p11+349006.100.1.2 1716604783 installed
+<13>Dec 19 20:58:21 rpmi: libpcre2-devel-10.46-alt1 p11+393424.100.2.1 1757182560 installed
+<13>Dec 19 20:58:21 rpmi: flex-2.6.4.0.88.9801-alt2 sisyphus+346193.200.3.2 1716466857 installed
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/boxes-2.3.2-alt1.src.rpm (w1.gzdio)
+Installing boxes-2.3.2-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.sg4L03
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf boxes-2.3.2
++ echo 'Source #0 (boxes-2.3.2.tar):'
+Source #0 (boxes-2.3.2.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/boxes-2.3.2.tar
++ cd boxes-2.3.2
++ /bin/chmod -c -Rf u+rwX,go-w .
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.irBB0z
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd boxes-2.3.2
++ make -j2
+make: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+mkdir out
+make: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+make: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+| For compilation info please refer to the boxes compilation FAQ
+| at https://boxes.thomasjensen.com/faq.html#q5
+make: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+make: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+sed -e 's/--BVERSION--/2.3.2/; s/--GLOBALCONF--/\/usr\/share\/boxes/' doc/boxes.1.in > doc/boxes.1
+make: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+make: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+sed -e 's/--BVERSION--/2.3.2/; s/--GLOBALCONF--/\/usr\/share\/boxes/' src/boxes.in.h > out/boxes.h
+make: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2'
+make -C src BOXES_PLATFORM=unix LEX=flex YACC=bison build
+make[1]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/src'
+echo parser.o lex.yy.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o > ../out/modules.txt
+make[1]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/src'
+make -C ../out -f ../src/Makefile BOXES_PLATFORM=unix ALL_OBJ="parser.o lex.yy.o boxes.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o" STRIP=true \
+    CFLAGS_ADDTL="-O " flags_unix boxes
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+echo parser.o lex.yy.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o > ../out/modules.txt
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+flex --header-file=lex.yy.h ../src/lexer.l
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+bison -Wall --verbose --defines=parser.h -o parser.c ../src/parser.y
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O  -Wno-unused-but-set-variable   -c -o parser.o parser.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O  -Wno-misleading-indentation   -c -o lex.yy.o lex.yy.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o boxes.o ../src/boxes.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o bxstring.o ../src/bxstring.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o cmdline.o ../src/cmdline.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o detect.o ../src/detect.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o discovery.o ../src/discovery.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o generate.o ../src/generate.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o input.o ../src/input.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o list.o ../src/list.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o logging.o ../src/logging.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o parsecode.o ../src/parsecode.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o parsing.o ../src/parsing.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o query.o ../src/query.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o regulex.o ../src/regulex.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o remove.o ../src/remove.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o shape.o ../src/shape.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o tools.o ../src/tools.c
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc -I. -I../src -Wall -W -O    -c -o unicode.o ../src/unicode.c
+../src/unicode.c: In function 'is_valid_vs16_base':
+../src/unicode.c:482:34: warning: implicit declaration of function 'uc_is_property_emoji'; did you mean 'uc_is_property_math'? [-Wimplicit-function-declaration]
+  482 |     return !is_keycap_base(c) && uc_is_property_emoji(c) && !uc_is_property_emoji_presentation(c);
+      |                                  ^~~~~~~~~~~~~~~~~~~~
+      |                                  uc_is_property_math
+../src/unicode.c:482:62: warning: implicit declaration of function 'uc_is_property_emoji_presentation' [-Wimplicit-function-declaration]
+  482 |     return !is_keycap_base(c) && uc_is_property_emoji(c) && !uc_is_property_emoji_presentation(c);
+      |                                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../src/unicode.c: In function 'emoji_atom_length':
+../src/unicode.c:489:41: warning: implicit declaration of function 'uc_is_property_extended_pictographic'; did you mean 'uc_is_property_unified_ideograph'? [-Wimplicit-function-declaration]
+  489 |     if (!uc_is_property_emoji(base) || !uc_is_property_extended_pictographic(base)) {
+      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                         uc_is_property_unified_ideograph
+../src/unicode.c:497:31: warning: implicit declaration of function 'uc_is_property_emoji_modifier_base'; did you mean 'uc_is_property_grapheme_base'? [-Wimplicit-function-declaration]
+  497 |     if (s[len] != char_nul && uc_is_property_emoji_modifier_base(base)
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                               uc_is_property_grapheme_base
+../src/unicode.c:498:16: warning: implicit declaration of function 'uc_is_property_emoji_modifier'; did you mean 'uc_is_property_extender'? [-Wimplicit-function-declaration]
+  498 |             && uc_is_property_emoji_modifier(s[len]))
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                uc_is_property_extender
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[2]: Entering directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+gcc  parser.o lex.yy.o boxes.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o -o boxes -lunistring -lpcre2-32 -lncurses
+ld: unicode.o: in function `emoji_atom_length':
+unicode.c:(.text+0x31): undefined reference to `uc_is_property_emoji'
+ld: unicode.c:(.text+0x4f): undefined reference to `uc_is_property_extended_pictographic'
+ld: unicode.c:(.text+0x77): undefined reference to `uc_is_property_emoji_modifier_base'
+ld: unicode.c:(.text+0x87): undefined reference to `uc_is_property_emoji_modifier'
+ld: unicode.c:(.text+0x9d): undefined reference to `uc_is_property_emoji'
+ld: unicode.o: in function `u32_width_with_emoji':
+unicode.c:(.text+0x7af): undefined reference to `uc_is_property_emoji_modifier_base'
+ld: unicode.c:(.text+0x7d6): undefined reference to `uc_is_property_emoji_modifier'
+ld: unicode.c:(.text+0x877): undefined reference to `uc_is_property_emoji'
+ld: unicode.c:(.text+0x887): undefined reference to `uc_is_property_emoji_presentation'
+collect2: error: ld returned 1 exit status
+make[2]: *** [../src/Makefile:70: boxes] Error 1
+make[2]: Leaving directory '/usr/src/RPM/BUILD/boxes-2.3.2/out'
+make[1]: *** [Makefile:52: build] Error 2
+make: *** [Makefile:85: build] Error 2
+error: Bad exit status from /usr/src/tmp/rpmb-tmp.irBB0z (%build)
+
+
+RPM build errors:
+    Bad exit status from /usr/src/tmp/rpmb-tmp.irBB0z (%build)
+Command exited with non-zero status 1
+2.43user 0.59system 0:03.07elapsed 98%CPU (0avgtext+0avgdata 38268maxresident)k
+0inputs+11888outputs (0major+58540minor)pagefaults 0swaps
+hsh-rebuild: rebuild of `pkg.tar' failed.

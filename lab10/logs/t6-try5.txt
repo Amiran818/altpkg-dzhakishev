@@ -1,0 +1,65 @@
+| For compilation info please refer to the boxes compilation FAQ
+| at https://boxes.thomasjensen.com/faq.html#q5
+make -C src BOXES_PLATFORM=unix LEX=flex YACC=bison build
+make[1]: Entering directory '/usr/src/boxes-2.3.2/src'
+echo parser.o lex.yy.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o > ../out/modules.txt
+make -C ../out -f ../src/Makefile BOXES_PLATFORM=unix ALL_OBJ="parser.o lex.yy.o boxes.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o" STRIP=true \
+    CFLAGS_ADDTL="-O " flags_unix boxes
+make[2]: Entering directory '/usr/src/boxes-2.3.2/out'
+echo parser.o lex.yy.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o > ../out/modules.txt
+gcc -I. -I../src -Wall -W -O    -c -o boxes.o ../src/boxes.c
+gcc -I. -I../src -Wall -W -O    -c -o bxstring.o ../src/bxstring.c
+gcc -I. -I../src -Wall -W -O    -c -o cmdline.o ../src/cmdline.c
+gcc -I. -I../src -Wall -W -O    -c -o detect.o ../src/detect.c
+gcc -I. -I../src -Wall -W -O    -c -o discovery.o ../src/discovery.c
+gcc -I. -I../src -Wall -W -O    -c -o generate.o ../src/generate.c
+gcc -I. -I../src -Wall -W -O    -c -o input.o ../src/input.c
+gcc -I. -I../src -Wall -W -O    -c -o list.o ../src/list.c
+gcc -I. -I../src -Wall -W -O    -c -o logging.o ../src/logging.c
+gcc -I. -I../src -Wall -W -O    -c -o parsecode.o ../src/parsecode.c
+gcc -I. -I../src -Wall -W -O    -c -o parsing.o ../src/parsing.c
+gcc -I. -I../src -Wall -W -O    -c -o query.o ../src/query.c
+gcc -I. -I../src -Wall -W -O    -c -o regulex.o ../src/regulex.c
+gcc -I. -I../src -Wall -W -O    -c -o remove.o ../src/remove.c
+gcc -I. -I../src -Wall -W -O    -c -o shape.o ../src/shape.c
+gcc -I. -I../src -Wall -W -O    -c -o tools.o ../src/tools.c
+gcc -I. -I../src -Wall -W -O    -c -o unicode.o ../src/unicode.c
+../src/unicode.c: In function 'is_valid_vs16_base':
+../src/unicode.c:482:34: warning: implicit declaration of function 'uc_is_property_emoji'; did you mean 'uc_is_property_math'? [-Wimplicit-function-declaration]
+  482 |     return !is_keycap_base(c) && uc_is_property_emoji(c) && !uc_is_property_emoji_presentation(c);
+      |                                  ^~~~~~~~~~~~~~~~~~~~
+      |                                  uc_is_property_math
+../src/unicode.c:482:62: warning: implicit declaration of function 'uc_is_property_emoji_presentation' [-Wimplicit-function-declaration]
+  482 |     return !is_keycap_base(c) && uc_is_property_emoji(c) && !uc_is_property_emoji_presentation(c);
+      |                                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../src/unicode.c: In function 'emoji_atom_length':
+../src/unicode.c:489:41: warning: implicit declaration of function 'uc_is_property_extended_pictographic'; did you mean 'uc_is_property_unified_ideograph'? [-Wimplicit-function-declaration]
+  489 |     if (!uc_is_property_emoji(base) || !uc_is_property_extended_pictographic(base)) {
+      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                         uc_is_property_unified_ideograph
+../src/unicode.c:497:31: warning: implicit declaration of function 'uc_is_property_emoji_modifier_base'; did you mean 'uc_is_property_grapheme_base'? [-Wimplicit-function-declaration]
+  497 |     if (s[len] != char_nul && uc_is_property_emoji_modifier_base(base)
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                               uc_is_property_grapheme_base
+../src/unicode.c:498:16: warning: implicit declaration of function 'uc_is_property_emoji_modifier'; did you mean 'uc_is_property_extender'? [-Wimplicit-function-declaration]
+  498 |             && uc_is_property_emoji_modifier(s[len]))
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                uc_is_property_extender
+gcc  parser.o lex.yy.o boxes.o bxstring.o cmdline.o detect.o discovery.o generate.o input.o list.o logging.o parsecode.o parsing.o query.o regulex.o remove.o shape.o tools.o unicode.o -o boxes -lunistring -lpcre2-32 -lncurses
+ld: unicode.o: in function `emoji_atom_length':
+unicode.c:(.text+0x31): undefined reference to `uc_is_property_emoji'
+ld: unicode.c:(.text+0x4f): undefined reference to `uc_is_property_extended_pictographic'
+ld: unicode.c:(.text+0x77): undefined reference to `uc_is_property_emoji_modifier_base'
+ld: unicode.c:(.text+0x87): undefined reference to `uc_is_property_emoji_modifier'
+ld: unicode.c:(.text+0x9d): undefined reference to `uc_is_property_emoji'
+ld: unicode.o: in function `u32_width_with_emoji':
+unicode.c:(.text+0x7af): undefined reference to `uc_is_property_emoji_modifier_base'
+ld: unicode.c:(.text+0x7d6): undefined reference to `uc_is_property_emoji_modifier'
+ld: unicode.c:(.text+0x877): undefined reference to `uc_is_property_emoji'
+ld: unicode.c:(.text+0x887): undefined reference to `uc_is_property_emoji_presentation'
+collect2: error: ld returned 1 exit status
+make[2]: *** [../src/Makefile:70: boxes] Error 1
+make[2]: Leaving directory '/usr/src/boxes-2.3.2/out'
+make[1]: *** [Makefile:52: build] Error 2
+make[1]: Leaving directory '/usr/src/boxes-2.3.2/src'
+make: *** [Makefile:85: build] Error 2

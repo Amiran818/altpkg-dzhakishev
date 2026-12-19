@@ -1,0 +1,10 @@
+<86>Dec 19 20:53:33 userdel[219245]: delete user 'rooter'
+<86>Dec 19 20:53:33 groupadd[219252]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 19 20:53:33 groupadd[219252]: group added to /etc/gshadow: name=rooter
+<86>Dec 19 20:53:33 groupadd[219252]: new group: name=rooter, GID=1003
+<86>Dec 19 20:53:33 useradd[219258]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 19 20:53:33 userdel[219269]: delete user 'builder'
+<86>Dec 19 20:53:33 groupadd[219276]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 19 20:53:33 groupadd[219276]: group added to /etc/gshadow: name=builder
+<86>Dec 19 20:53:33 groupadd[219276]: new group: name=builder, GID=1004
+<86>Dec 19 20:53:33 useradd[219282]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
