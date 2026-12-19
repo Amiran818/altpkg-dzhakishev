@@ -1,0 +1,3 @@
+configure (без libncursesw-devel): rc=1
+checking for initscr in -lncursesw... no
+configure: error: library ncursesw not found: install libncursesw-devel

@@ -1,0 +1,3 @@
+  --disable-keypad        do not decode function key sequences (exit on ESC)
+  --enable-margin=N       window margin from screen edge [2]
+

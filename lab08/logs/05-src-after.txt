@@ -1,0 +1,14 @@
+aclocal.m4
+autom4te.cache
+compile
+config.h.in
+configure
+configure.ac
+depcomp
+install-sh
+keyscan.c
+Makefile.am
+Makefile.in
+missing
+test-driver
+tests

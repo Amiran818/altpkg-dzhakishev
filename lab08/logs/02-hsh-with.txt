@@ -1,0 +1,4 @@
+configure (с libncursesw-devel): rc=0
+checking for initscr in -lncursesw... yes
+checking for dzh_nosuch_func in -ldzhnosuch... no
+gcc -g -O2 -o keyscan keyscan.c -lncursesw 

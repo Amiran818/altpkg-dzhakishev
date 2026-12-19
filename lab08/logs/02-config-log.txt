@@ -1,0 +1,19 @@
+configure:3217: checking for initscr in -lncursesw
+configure:3246: gcc -o conftest -g -O2   conftest.c -lncursesw   >&5
+configure:3246: $? = 0
+configure:3256: result: yes
+configure:3269: checking for dzh_nosuch_func in -ldzhnosuch
+configure:3298: gcc -o conftest -g -O2   conftest.c -ldzhnosuch  -lncursesw  >&5
+ld: cannot find -ldzhnosuch: No such file or directory
+collect2: error: ld returned 1 exit status
+configure:3298: $? = 1
+configure: failed program was:
+| char dzh_nosuch_func (void);
+| int
+| main (void)
+| {
+| return dzh_nosuch_func ();
+|   ;
+|   return 0;
+| }
+configure:3308: result: no

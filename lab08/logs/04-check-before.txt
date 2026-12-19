@@ -1,0 +1,1 @@
+make check без TESTS: rc=0

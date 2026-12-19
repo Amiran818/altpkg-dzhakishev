@@ -1,0 +1,23 @@
+make  check-TESTS
+make[1]: вход в каталог «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
+make[2]: вход в каталог «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
+FAIL: tests/notty.sh
+============================================================================
+Testsuite summary for keyscan 1.0
+============================================================================
+# TOTAL: 1
+# PASS:  0
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  1
+# XPASS: 0
+# ERROR: 0
+============================================================================
+See ./test-suite.log
+Please report to dzhakishev@altlinux.org
+============================================================================
+make[2]: *** [Makefile:705: test-suite.log] Error 1
+make[2]: выход из каталога «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
+make[1]: *** [Makefile:813: check-TESTS] Error 2
+make[1]: выход из каталога «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
+make: *** [Makefile:1024: check-am] Error 2

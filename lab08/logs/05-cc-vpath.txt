@@ -1,0 +1,1 @@
+gcc -I. -I/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan    -Wall -Wextra -g -O2 -c -o keyscan-keyscan.o `test -f 'keyscan.c' || echo '/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan/'`keyscan.c

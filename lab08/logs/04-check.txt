@@ -1,0 +1,17 @@
+make  check-TESTS
+make[1]: вход в каталог «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
+make[2]: вход в каталог «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
+PASS: tests/notty.sh
+============================================================================
+Testsuite summary for keyscan 1.0
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: выход из каталога «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
+make[1]: выход из каталога «/home/user/lab08-work/altpkg-dzhakishev/lab08/keyscan»
