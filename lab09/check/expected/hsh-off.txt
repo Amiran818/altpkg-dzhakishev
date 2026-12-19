@@ -1,0 +1,24 @@
+== LC_MESSAGES=ru_RU.UTF-8
+Привет, мир!
+Эта программа демонстрирует перевод сообщений.
+Подсчёт файлов в корзине:
+найден 1 файл
+найдено 2 файла
+найдено 5 файлов
+Хорошего дня!
+== LC_MESSAGES=C.UTF-8
+Hello, world!
+This program demonstrates the translation of messages.
+Counting files in the basket:
+1 file found
+2 files found
+5 files found
+Have a nice day!
+== LC_MESSAGES=de_DE.UTF-8
+Hello, world!
+This program demonstrates the translation of messages.
+Counting files in the basket:
+1 file found
+2 files found
+5 files found
+Have a nice day!
