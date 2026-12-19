@@ -1,0 +1,9 @@
+configure (оба devel-пакета): rc=0
+checking for rhash.h... yes
+checking for rhash_msg in -lrhash... yes
+checking for readline in -lreadline... yes
+gcc -Wall -Wextra -g -O2   -o rhasher rhasher.o  -lreadline -lrhash 
+make check: rc=0
+# TOTAL: 2 # PASS:  2 # FAIL:  0 
+	libreadline.so.8 => /lib64/libreadline.so.8 (0x00007f939b559000)
+	librhash.so.0 => /lib64/librhash.so.0 (0x00007f939b532000)

@@ -1,0 +1,18 @@
+make  check-TESTS
+make[1]: вход в каталог «/home/user/lab08-work/altpkg-dzhakishev/lab08/rhasher»
+make[2]: вход в каталог «/home/user/lab08-work/altpkg-dzhakishev/lab08/rhasher»
+PASS: tests/hashes.sh
+PASS: tests/pipe.sh
+============================================================================
+Testsuite summary for rhasher 1.0
+============================================================================
+# TOTAL: 2
+# PASS:  2
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: выход из каталога «/home/user/lab08-work/altpkg-dzhakishev/lab08/rhasher»
+make[1]: выход из каталога «/home/user/lab08-work/altpkg-dzhakishev/lab08/rhasher»

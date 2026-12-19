@@ -1,0 +1,8 @@
+configure (librhash-devel, без libreadline-devel): rc=0
+checking for rhash.h... yes
+checking for rhash_msg in -lrhash... yes
+checking for readline in -lreadline... no
+gcc -Wall -Wextra -g -O2   -o rhasher rhasher.o  -lrhash 
+make check: rc=0
+# TOTAL: 2 # PASS:  2 # FAIL:  0 
+	librhash.so.0 => /lib64/librhash.so.0 (0x00007f26d314c000)

@@ -1,0 +1,3 @@
+configure (без librhash-devel): rc=1
+checking for rhash.h... no
+configure: error: rhash.h not found: install librhash-devel

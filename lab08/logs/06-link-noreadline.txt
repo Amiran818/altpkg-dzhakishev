@@ -1,0 +1,1 @@
+gcc -Wall -Wextra -g -O2   -o rhasher rhasher.o  -lrhash 
