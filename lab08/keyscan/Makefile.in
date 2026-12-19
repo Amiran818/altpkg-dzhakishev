@@ -1,7 +1,7 @@
 # Makefile.in - прототип, подстановки выполняет configure (задание 2)
 CC = @CC@
 CFLAGS = @CFLAGS@
-DEFS = @DEFS@
+DEFS = @DEFS@ -I.
 LIBS = @LIBS@
 
 keyscan: keyscan.c
