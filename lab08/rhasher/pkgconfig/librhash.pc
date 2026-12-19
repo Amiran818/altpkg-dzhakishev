@@ -1,0 +1,12 @@
+# librhash-devel в p11 не содержит файла pkg-config; описание составлено
+# по составу пакета (rpm -ql librhash-devel). Использование:
+#   PKG_CONFIG_PATH=$PWD/pkgconfig pkg-config --cflags --libs librhash
+prefix=/usr
+libdir=${prefix}/lib64
+includedir=${prefix}/include
+
+Name: librhash
+Description: RHash library for computing hash sums
+Version: 1.3.5
+Libs: -L${libdir} -lrhash
+Cflags: -I${includedir}

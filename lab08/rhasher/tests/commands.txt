@@ -1,0 +1,10 @@
+md5 sample.txt
+sha1 "abc
+Sha256 "abc
+crc32 "123456789
+whirlpool "x
+md5 no-such-file.txt
+
+MD5 sample.txt
+sha512 "
+sha1
