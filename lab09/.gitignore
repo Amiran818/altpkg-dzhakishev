@@ -1,5 +1,34 @@
 # порождаемые файлы ЛР9
+# ручная цепочка (Makefile.manual): программа, шаблон, скомпилированные переводы
 src/dzhello
 locale/
 po/*.pot
 *.mo
+*.gmo
+# autotools: autoreconf (aclocal, autoconf, autoheader, automake, autopoint)
+/aclocal.m4
+/autom4te.cache/
+/build-aux/
+/m4/
+/configure
+/config.h.in
+/ABOUT-NLS
+Makefile.in
+po/Makefile.in.in
+po/Makevars.template
+po/Rules-quot
+po/*.sed
+po/*.sin
+po/*.header
+# configure и make
+/config.h
+/config.log
+/config.status
+/stamp-h1
+Makefile
+po/POTFILES
+po/stamp-po
+po/*.po~
+src/.deps/
+*.o
+/dzhello-*.tar.gz

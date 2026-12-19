@@ -1,3 +1,4 @@
+# Запуск: make -f Makefile.manual (после задания 6 файл Makefile порождается configure)
 # Цепочка получения перевода, описанная вручную (задания 3-5):
 #   src/dzhello.c -> po/dzhello.pot -> po/ru.po -> locale/ru/LC_MESSAGES/dzhello.mo
 # Исходные файлы: src/dzhello.c, po/ru.po; порождаемые: po/dzhello.pot,
