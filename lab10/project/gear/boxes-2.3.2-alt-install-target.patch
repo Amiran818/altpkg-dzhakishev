@@ -1,0 +1,57 @@
+From 3652cc20569dbca0443e951eae64eff51cc68112 Mon Sep 17 00:00:00 2001
+From: Amir Dzhakishev <dzhakishev@altlinux.org>
+Date: Sun, 20 Dec 2026 00:03:07 +0300
+Subject: [PATCH 3/4] build: add install target with DESTDIR, PREFIX, BINDIR
+ and MANDIR
+
+The binary, the manual page and the global configuration file
+(GLOBALCONF) are installed into the given directories.
+---
+ Makefile | 17 ++++++++++++++++-
+ 1 file changed, 16 insertions(+), 1 deletion(-)
+
+diff --git a/Makefile b/Makefile
+index 4ef7f09..773f139 100644
+--- a/Makefile
++++ b/Makefile
+@@ -24,6 +24,11 @@ DOC_FILES  = doc/boxes.1 doc/boxes.el
+ PKG_NAME   = boxes-$(BVERSION)
+ OUT_DIR    = out
+ 
++# Installation directories (DESTDIR is supported for staged installs)
++PREFIX     ?= /usr/local
++BINDIR     ?= $(PREFIX)/bin
++MANDIR     ?= $(PREFIX)/share/man
++
+ # Set some defaults for BX_LEX and BX_YACC but allow env variables to override them.
+ BX_LEX  ?= flex
+ BX_YACC ?= bison
+@@ -47,7 +52,7 @@ WINDOWS_CMOCKA_DLL     ?= $(WIN_CMOCKA_DIR)/bin/cmocka.dll
+ WINDOWS_CMOCKA_INCLUDE ?= ../$(WIN_CMOCKA_DIR)/include
+ WINDOWS_CMOCKA_LDFLAGS ?= -L../$(WIN_CMOCKA_DIR)/lib
+ 
+-.PHONY: clean cleanall build cov windows debug windows.debug windows.prereq infomsg replaceinfos test covtest \
++.PHONY: install clean cleanall build cov windows debug windows.debug windows.prereq infomsg replaceinfos test covtest \
+         package windows.package package_common utest windows.utest static
+ 
+ 
+@@ -140,6 +145,16 @@ doc/boxes.1.html: doc/boxes.1
+ 	@echo "Conversion complete. Excessive manual work remains."
+ 
+ 
++# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
++#    Install (Unix)
++# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
++
++install: $(OUT_DIR)/boxes doc/boxes.1
++	install -D -m 755 $(OUT_DIR)/boxes $(DESTDIR)$(BINDIR)/boxes
++	install -D -m 644 doc/boxes.1 $(DESTDIR)$(MANDIR)/man1/boxes.1
++	install -D -m 644 boxes-config $(DESTDIR)$(GLOBALCONF)
++
++
+ # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+ #    Static Build (Unix)
+ # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+-- 
+2.50.1
+

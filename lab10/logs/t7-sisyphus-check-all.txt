@@ -1,0 +1,6 @@
+x86_64/RPMS.hasher/boxes-2.3.2-alt1.x86_64.rpm: signature not found
+sisyphus_check: check-gpg ERROR: package signatures violation
+x86_64/RPMS.hasher/boxes-debuginfo-2.3.2-alt1.x86_64.rpm: signature not found
+sisyphus_check: check-gpg ERROR: package signatures violation
+SRPMS.hasher/boxes-2.3.2-alt1.src.rpm: signature not found
+sisyphus_check: check-gpg ERROR: package signatures violation

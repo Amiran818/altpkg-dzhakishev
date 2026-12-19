@@ -1,0 +1,37 @@
+From 955442fd2330b10a289b1d6b08ab22dad07119fc Mon Sep 17 00:00:00 2001
+From: Amir Dzhakishev <dzhakishev@altlinux.org>
+Date: Sun, 20 Dec 2026 00:03:07 +0300
+Subject: [PATCH 2/4] build: allow to keep symbols (STRIP_BINARY=false)
+
+The build target always stripped the binary, so the debug information
+could not be extracted by the packaging tools.
+---
+ src/Makefile | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+diff --git a/src/Makefile b/src/Makefile
+index ca8c54b..34f92a2 100644
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -19,6 +19,9 @@ CC         = gcc
+ endif
+ 
+ OUT_DIR    = ../out
++# Set STRIP_BINARY=false to keep the symbols, e.g. when a distribution
++# package extracts the debug information itself.
++STRIP_BINARY ?= true
+ SRC_DIR    = ../src
+ VPATH      = $(SRC_DIR):$(SRC_DIR)/misc
+ 
+@@ -49,7 +52,7 @@ $(OUT_DIR):
+ 	mkdir $(OUT_DIR)
+ 
+ build: flags_$(BOXES_PLATFORM) | $(OUT_DIR)
+-	$(MAKE) -C $(OUT_DIR) -f $(SRC_DIR)/Makefile BOXES_PLATFORM=$(BOXES_PLATFORM) ALL_OBJ="$(ALL_OBJ)" STRIP=true \
++	$(MAKE) -C $(OUT_DIR) -f $(SRC_DIR)/Makefile BOXES_PLATFORM=$(BOXES_PLATFORM) ALL_OBJ="$(ALL_OBJ)" STRIP=$(STRIP_BINARY) \
+ 	    CFLAGS_ADDTL="-O $(CFLAGS_ADDTL)" flags_$(BOXES_PLATFORM) $(BOXES_EXECUTABLE_NAME)
+ 
+ static: flags_$(BOXES_PLATFORM) | $(OUT_DIR)
+-- 
+2.50.1
+

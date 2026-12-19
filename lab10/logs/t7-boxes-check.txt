@@ -1,0 +1,7 @@
+PASS version
+PASS alt
+PASS stone
+PASS remove
+PASS config
+PASS alt_info
+rc=0

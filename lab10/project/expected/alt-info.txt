@@ -1,0 +1,3 @@
+Author:                 Amir Dzhakishev <dzhakishev@altlinux.org>
+Configuration File:     /etc/boxes/boxes-config
+Tags:                   simple, box, label

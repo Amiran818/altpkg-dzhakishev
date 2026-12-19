@@ -1,0 +1,6 @@
+/etc/boxes
+/etc/boxes/boxes-config
+/usr/bin/boxes
+/usr/share/doc/boxes-2.3.2
+/usr/share/doc/boxes-2.3.2/README.md
+/usr/share/man/man1/boxes.1.xz

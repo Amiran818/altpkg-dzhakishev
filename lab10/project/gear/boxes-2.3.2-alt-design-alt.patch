@@ -1,0 +1,55 @@
+From 5e0072d164fff84a18f55bf17adc0ba48b84cb11 Mon Sep 17 00:00:00 2001
+From: Amir Dzhakishev <dzhakishev@altlinux.org>
+Date: Sun, 20 Dec 2026 00:03:07 +0300
+Subject: [PATCH 4/4] config: add design "alt"
+
+A simple box with an "ALT" label in the top border.
+---
+ boxes-config | 33 +++++++++++++++++++++++++++++++++
+ 1 file changed, 33 insertions(+)
+
+diff --git a/boxes-config b/boxes-config
+index eb99144..87fef66 100644
+--- a/boxes-config
++++ b/boxes-config
+@@ -3542,4 +3542,37 @@ END dragon
+ # ============================================================================
+ 
+ 
++BOX alt
++
++author   "Amir Dzhakishev <dzhakishev@altlinux.org>"
++designer "Amir Dzhakishev <dzhakishev@altlinux.org>"
++tags     ("simple", "box", "label")
++
++sample
++    +=[ ALT ]=============+
++    |                     |
++    |  packaged for ALT   |
++    |                     |
++    +=====================+
++ends
++
++shapes {
++    nw ("+") nnw ("=[ ALT ]") n ("=") ne ("+")
++     w ("|")                           e ("|")
++    sw ("+")                  s ("=") se ("+")
++}
++
++padding {
++    horiz 2
++    vert 1
++}
++
++elastic (n,e,s,w)
++
++END alt
++
++
++# ============================================================================
++
++
+ # vim: set ai sw=4 expandtab syn=boxes:
+-- 
+2.50.1
+

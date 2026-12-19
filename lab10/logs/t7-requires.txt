@@ -1,0 +1,14 @@
+/lib64/ld-linux-x86-64.so.2
+libc.so.6(GLIBC_2.14)(64bit)
+libc.so.6(GLIBC_2.2.5)(64bit)
+libc.so.6(GLIBC_2.3.4)(64bit)
+libc.so.6(GLIBC_2.33)(64bit)
+libc.so.6(GLIBC_2.34)(64bit)
+libc.so.6(GLIBC_2.38)(64bit)
+libc.so.6(GLIBC_2.4)(64bit)
+libpcre2-32.so.0()(64bit) >= set:khGdUldG1DIZ4UEsVa
+rpmlib(SetVersions)
+libtinfo.so.6()(64bit) >= set:mkUP8dew0
+libunistring.so.2()(64bit) >= set:nicL3ZhTZqGoC3tK7JZnZp4SES4fqjime5AcBSQNnDZ9giZpcWLJuy6C4AaElI5pGb1
+rtld(GNU_HASH)
+rpmlib(PayloadIsLzma)

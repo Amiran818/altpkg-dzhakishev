@@ -1,0 +1,3 @@
+tar: v@version@:. name=@name@-@version@
+copy: *.patch
+spec: boxes.spec
