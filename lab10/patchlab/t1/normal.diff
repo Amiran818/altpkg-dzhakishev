@@ -1,0 +1,4 @@
+9c9
+< #define MAX_NAME 32
+---
+> #define MAX_NAME 64

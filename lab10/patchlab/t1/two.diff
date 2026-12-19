@@ -1,0 +1,20 @@
+--- greet.c.orig	2026-12-19 23:40:52.287898570 +0300
++++ greet2.c	2026-12-19 23:41:00.664078380 +0300
+@@ -6,7 +6,7 @@
+ #include <string.h>
+ 
+ #define GREETING "Hello"
+-#define MAX_NAME 32
++#define MAX_NAME 64
+ 
+ /* Печатает одну строку приветствия. */
+ static void greet(const char *name)
+@@ -34,7 +34,7 @@
+ 
+ 	if (argc < 2) {
+ 		usage(argv[0]);
+-		return 1;
++		return 2;
+ 	}
+ 	for (i = 1; i < argc; i++)
+ 		greet(argv[i]);
