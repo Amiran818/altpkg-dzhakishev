@@ -1,0 +1,4 @@
+C.utf8 de_DE.utf8 ru_RU.utf8 
+/usr/bin/dzhello
+/usr/share/locale/ru/LC_MESSAGES/dzhello.mo
+dzhakishev-i18n-1.0-alt1.x86_64
