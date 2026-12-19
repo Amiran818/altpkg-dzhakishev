@@ -34,7 +34,7 @@ int main(int argc, char *argv[])
 
     /* TRANSLATORS: the traditional first line of output */
     fputs(_("Hello, world!\n"), stdout);
-    fputs(_("This program demonstrates message translation.\n"), stdout);
+    fputs(_("This program demonstrates the translation of messages.\n"), stdout);
     /* TRANSLATORS: header of the list printed by the counter loop */
     fputs(_("Counting files in the basket:\n"), stdout);
 
@@ -44,6 +44,7 @@ int main(int argc, char *argv[])
         printf(_("%d file(s) found\n"), n);
     }
 
-    fputs(_("Done.\n"), stdout);
+    /* TRANSLATORS: farewell printed at the end */
+    fputs(_("Have a nice day!\n"), stdout);
     return 0;
 }

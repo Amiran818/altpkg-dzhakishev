@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dzhello 1.0\n"
 "Report-Msgid-Bugs-To: dzhakishev@altlinux.org\n"
-"POT-Creation-Date: 2026-12-19 23:05+0300\n"
+"POT-Creation-Date: 2026-12-19 23:06+0300\n"
 "PO-Revision-Date: 2026-12-19 23:10+0300\n"
 "Last-Translator: Amir Dzhakishev <dzhakishev@altlinux.org>\n"
 "Language-Team: Russian\n"
@@ -25,7 +25,7 @@ msgid "Hello, world!\n"
 msgstr "Привет, мир!\n"
 
 #: src/dzhello.c:37
-msgid "This program demonstrates message translation.\n"
+msgid "This program demonstrates the translation of messages.\n"
 msgstr "Эта программа демонстрирует перевод сообщений.\n"
 
 #. TRANSLATORS: header of the list printed by the counter loop
@@ -39,6 +39,10 @@ msgstr "Подсчёт файлов в корзине:\n"
 msgid "%d file(s) found\n"
 msgstr "найдено файлов: %d\n"
 
-#: src/dzhello.c:47
-msgid "Done.\n"
-msgstr "Готово.\n"
+#. TRANSLATORS: farewell printed at the end
+#: src/dzhello.c:48
+msgid "Have a nice day!\n"
+msgstr "Хорошего дня!\n"
+
+#~ msgid "Done.\n"
+#~ msgstr "Готово.\n"
