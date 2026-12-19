@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dzhello 1.0\n"
 "Report-Msgid-Bugs-To: dzhakishev@altlinux.org\n"
-"POT-Creation-Date: 2026-12-19 23:07+0300\n"
+"POT-Creation-Date: 2026-12-19 23:09+0300\n"
 "PO-Revision-Date: 2026-12-19 23:10+0300\n"
 "Last-Translator: Amir Dzhakishev <dzhakishev@altlinux.org>\n"
 "Language-Team: Russian\n"
@@ -20,21 +20,21 @@ msgstr ""
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #. TRANSLATORS: the traditional first line of output
-#: src/dzhello.c:36
+#: src/dzhello.c:42
 msgid "Hello, world!\n"
 msgstr "Привет, мир!\n"
 
-#: src/dzhello.c:37
+#: src/dzhello.c:43
 msgid "This program demonstrates the translation of messages.\n"
 msgstr "Эта программа демонстрирует перевод сообщений.\n"
 
 #. TRANSLATORS: header of the list printed by the counter loop
-#: src/dzhello.c:39
+#: src/dzhello.c:45
 msgid "Counting files in the basket:\n"
 msgstr "Подсчёт файлов в корзине:\n"
 
 #. TRANSLATORS: %d is the number of files
-#: src/dzhello.c:44
+#: src/dzhello.c:51
 #, c-format
 msgid "%d file found\n"
 msgid_plural "%d files found\n"
@@ -42,8 +42,17 @@ msgstr[0] "найден %d файл\n"
 msgstr[1] "найдено %d файла\n"
 msgstr[2] "найдено %d файлов\n"
 
+#. TRANSLATORS: %d is the sum of all counter values
+#: src/dzhello.c:55
+#, c-format
+msgid "Total: %d file\n"
+msgid_plural "Total: %d files\n"
+msgstr[0] "Всего: %d файл\n"
+msgstr[1] "Всего: %d файла\n"
+msgstr[2] "Всего: %d файлов\n"
+
 #. TRANSLATORS: farewell printed at the end
-#: src/dzhello.c:48
+#: src/dzhello.c:59
 msgid "Have a nice day!\n"
 msgstr "Хорошего дня!\n"
 
