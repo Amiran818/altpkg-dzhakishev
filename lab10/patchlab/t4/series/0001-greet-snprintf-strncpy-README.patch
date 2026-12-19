@@ -1,0 +1,40 @@
+From d3ccfe900e623d531517bce62f102c4abf6e5f71 Mon Sep 17 00:00:00 2001
+From: Amir Dzhakishev <dzhakishev@altlinux.org>
+Date: Sat, 19 Dec 2026 23:45:03 +0300
+Subject: [PATCH 1/2] =?UTF-8?q?greet:=20snprintf=20=D0=B2=D0=BC=D0=B5?=
+ =?UTF-8?q?=D1=81=D1=82=D0=BE=20strncpy,=20=D1=84=D0=B0=D0=B9=D0=BB=20READ?=
+ =?UTF-8?q?ME?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ README  | 1 +
+ greet.c | 3 +--
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+ create mode 100644 README
+
+diff --git a/README b/README
+new file mode 100644
+index 0000000..f011ce9
+--- /dev/null
++++ b/README
+@@ -0,0 +1 @@
++greet - учебная программа для работы с патчами.
+diff --git a/greet.c b/greet.c
+index ca1a905..a922c6c 100644
+--- a/greet.c
++++ b/greet.c
+@@ -13,8 +13,7 @@ static void greet(const char *name)
+ {
+ 	char buf[MAX_NAME];
+ 
+-	strncpy(buf, name, sizeof(buf) - 1);
+-	buf[sizeof(buf) - 1] = '\0';
++	snprintf(buf, sizeof(buf), "%s", name);
+ 	printf("%s, %s!\n", GREETING, buf);
+ }
+ 
+-- 
+2.50.1
+

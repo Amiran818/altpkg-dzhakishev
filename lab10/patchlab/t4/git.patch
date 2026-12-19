@@ -1,0 +1,21 @@
+diff --git a/README b/README
+new file mode 100644
+index 0000000..f011ce9
+--- /dev/null
++++ b/README
+@@ -0,0 +1 @@
++greet - учебная программа для работы с патчами.
+diff --git a/greet.c b/greet.c
+index ca1a905..a922c6c 100644
+--- a/greet.c
++++ b/greet.c
+@@ -13,8 +13,7 @@ static void greet(const char *name)
+ {
+ 	char buf[MAX_NAME];
+ 
+-	strncpy(buf, name, sizeof(buf) - 1);
+-	buf[sizeof(buf) - 1] = '\0';
++	snprintf(buf, sizeof(buf), "%s", name);
+ 	printf("%s, %s!\n", GREETING, buf);
+ }
+ 

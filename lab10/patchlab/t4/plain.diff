@@ -1,0 +1,18 @@
+diff -ruN old/greet.c new/greet.c
+--- old/greet.c	2026-12-19 23:44:46.000000000 +0300
++++ new/greet.c	2026-12-19 23:44:46.000000000 +0300
+@@ -13,8 +13,7 @@
+ {
+ 	char buf[MAX_NAME];
+ 
+-	strncpy(buf, name, sizeof(buf) - 1);
+-	buf[sizeof(buf) - 1] = '\0';
++	snprintf(buf, sizeof(buf), "%s", name);
+ 	printf("%s, %s!\n", GREETING, buf);
+ }
+ 
+diff -ruN old/README new/README
+--- old/README	1970-01-01 03:00:00.000000000 +0300
++++ new/README	2026-12-19 23:44:46.000000000 +0300
+@@ -0,0 +1 @@
++greet - учебная программа для работы с патчами.

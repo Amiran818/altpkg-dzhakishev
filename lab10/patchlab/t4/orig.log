@@ -1,0 +1,2 @@
+Amir Dzhakishev <dzhakishev@altlinux.org> | greet: -Wextra в CFLAGS по умолчанию
+Amir Dzhakishev <dzhakishev@altlinux.org> | greet: snprintf вместо strncpy, файл README
