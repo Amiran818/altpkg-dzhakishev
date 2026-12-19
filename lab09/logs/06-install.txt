@@ -1,0 +1,30 @@
+Making install in po
+make[1]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+installing ru.gmo as /home/user/lab09-work/inst/share/locale/ru/LC_MESSAGES/dzhello.mo
+if test "dzhello" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /home/user/lab09-work/inst/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/ginstall -c -m 644 ./$file \
+		    /home/user/lab09-work/inst/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /home/user/lab09-work/inst/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+Making install in src
+make[1]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09/src»
+make[2]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09/src»
+ /usr/bin/mkdir -p '/home/user/lab09-work/inst/bin'
+  /usr/bin/ginstall -c dzhello '/home/user/lab09-work/inst/bin'
+make[2]: Цель «install-data-am» не требует выполнения команд.
+make[2]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09/src»
+make[1]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09/src»
+make[1]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09»
+make[2]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09»
+make[2]: Цель «install-exec-am» не требует выполнения команд.
+make[2]: Цель «install-data-am» не требует выполнения команд.
+make[2]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09»
+make[1]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09»

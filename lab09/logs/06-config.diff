@@ -1,0 +1,4 @@
+51c51
+< /* #undef WITH_TOTAL */
+---
+> #define WITH_TOTAL 1

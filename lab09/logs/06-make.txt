@@ -1,0 +1,91 @@
+make  all-recursive
+make[1]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09»
+Making all in po
+make[2]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+make dzhello.pot-update
+make[3]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+sed -e '/^#/d' remove-potcdate.sin > t-remove-potcdate.sed
+mv t-remove-potcdate.sed remove-potcdate.sed
+package_gnu=""; \
+test -n "$package_gnu" || { \
+  if { if (LC_ALL=C find --version) 2>/dev/null | grep GNU >/dev/null; then \
+         LC_ALL=C find -L .. -maxdepth 1 -type f -size -10000000c -exec grep -i 'GNU dzhello' /dev/null '{}' ';' 2>/dev/null; \
+       else \
+         LC_ALL=C grep -i 'GNU dzhello' ../* 2>/dev/null; \
+       fi; \
+     } | grep -v 'libtool:' >/dev/null; then \
+     package_gnu=yes; \
+   else \
+     package_gnu=no; \
+   fi; \
+}; \
+if test "$package_gnu" = "yes"; then \
+  package_prefix='GNU '; \
+else \
+  package_prefix=''; \
+fi; \
+if test -n 'dzhakishev@altlinux.org' || test 'dzhakishev@altlinux.org' = '@'PACKAGE_BUGREPORT'@'; then \
+  msgid_bugs_address='dzhakishev@altlinux.org'; \
+else \
+  msgid_bugs_address='dzhakishev@altlinux.org'; \
+fi; \
+case `/usr/bin/xgettext --version | sed 1q | sed -e 's,^[^0-9]*,,'` in \
+  '' | 0.[0-9] | 0.[0-9].* | 0.1[0-5] | 0.1[0-5].* | 0.16 | 0.16.[0-1]*) \
+    /usr/bin/xgettext --default-domain=dzhello --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Amir Dzhakishev' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=N_ --from-code=UTF-8  \
+    ;; \
+  *) \
+    /usr/bin/xgettext --default-domain=dzhello --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Amir Dzhakishev' \
+      --package-name="${package_prefix}dzhello" \
+      --package-version='1.0' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=N_ --from-code=UTF-8  \
+    ;; \
+esac
+test ! -f dzhello.po || { \
+  if test -f ./dzhello.pot-header; then \
+    sed -e '1,/^#$/d' < dzhello.po > dzhello.1po && \
+    cat ./dzhello.pot-header dzhello.1po > dzhello.po && \
+    rm -f dzhello.1po \
+    || exit 1; \
+  fi; \
+  if test -f ./dzhello.pot; then \
+    sed -f remove-potcdate.sed < ./dzhello.pot > dzhello.1po && \
+    sed -f remove-potcdate.sed < dzhello.po > dzhello.2po && \
+    if cmp dzhello.1po dzhello.2po >/dev/null 2>&1; then \
+      rm -f dzhello.1po dzhello.2po dzhello.po; \
+    else \
+      rm -f dzhello.1po dzhello.2po ./dzhello.pot && \
+      mv dzhello.po ./dzhello.pot; \
+    fi; \
+  else \
+    mv dzhello.po ./dzhello.pot; \
+  fi; \
+}
+make[3]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+test ! -f ./dzhello.pot || \
+  test -z "ru.gmo" || make ru.gmo
+make[3]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+/usr/bin/msgmerge --update  --lang=ru --previous ru.po dzhello.pot
+. завершено.
+rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po dzhello.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+ru.1po: 5 переведённых сообщений.
+make[3]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+touch ./stamp-po
+make[2]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09/po»
+Making all in src
+make[2]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09/src»
+gcc -DHAVE_CONFIG_H -I. -I..  -DLOCALEDIR=\"/home/user/lab09-work/inst/share/locale\"   -g -O2 -MT dzhello.o -MD -MP -MF .deps/dzhello.Tpo -c -o dzhello.o dzhello.c
+mv -f .deps/dzhello.Tpo .deps/dzhello.Po
+gcc  -g -O2   -o dzhello dzhello.o  
+make[2]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09/src»
+make[2]: вход в каталог «/home/user/lab09-work/altpkg-dzhakishev/lab09»
+make[2]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09»
+make[1]: выход из каталога «/home/user/lab09-work/altpkg-dzhakishev/lab09»
