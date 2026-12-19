@@ -1,0 +1,12 @@
+diff -ur s1/greet.c s2/greet.c
+--- s1/greet.c	2026-12-19 23:44:02.049782866 +0300
++++ s2/greet.c	2026-12-19 23:44:02.088768418 +0300
+@@ -5,7 +5,7 @@
+ #include <stdio.h>
+ #include <string.h>
+ 
+-#define GREETING "Hello"
++#define GREETING "Hi"
+ #define MAX_NAME 32
+ 
+ /* Печатает одну строку приветствия. */

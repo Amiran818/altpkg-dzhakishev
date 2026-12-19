@@ -1,0 +1,23 @@
+diff -ur s2/greet.c s3/greet.c
+--- s2/greet.c	2026-12-19 23:44:02.088768418 +0300
++++ s3/greet.c	2026-12-19 23:44:02.103762861 +0300
+@@ -31,7 +31,6 @@
+ int main(int argc, char *argv[])
+ {
+ 	int i;
+-	fprintf(stderr, "debug: argc=%d\n", argc);
+ 
+ 	if (argc < 2) {
+ 		usage(argv[0]);
+diff -ur s2/Makefile s3/Makefile
+--- s2/Makefile	2026-12-19 23:44:02.084769899 +0300
++++ s3/Makefile	2026-12-19 23:44:02.114758786 +0300
+@@ -1,6 +1,6 @@
+ CC ?= cc
+ CFLAGS ?= -O2 -Wall -Wextra
+-PREFIX ?= /usr/local
++PREFIX ?= /usr
++BINDIR ?= $(PREFIX)/bin
+ 
+ all: greet
+ 

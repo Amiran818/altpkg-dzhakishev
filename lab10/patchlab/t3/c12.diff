@@ -1,0 +1,30 @@
+diff -u s1/greet.c s2/greet.c
+--- s1/greet.c	2026-12-19 23:44:02.049782866 +0300
++++ s2/greet.c	2026-12-19 23:44:02.088768418 +0300
+@@ -5,7 +5,7 @@
+ #include <stdio.h>
+ #include <string.h>
+ 
+-#define GREETING "Hello"
++#define GREETING "Hi"
+ #define MAX_NAME 32
+ 
+ /* Печатает одну строку приветствия. */
+@@ -31,6 +31,7 @@
+ int main(int argc, char *argv[])
+ {
+ 	int i;
++	fprintf(stderr, "debug: argc=%d\n", argc);
+ 
+ 	if (argc < 2) {
+ 		usage(argv[0]);
+unchanged:
+--- s0/Makefile	2026-12-19 23:44:02.027791016 +0300
++++ s1/Makefile	2026-12-19 23:44:02.076772863 +0300
+@@ -1,5 +1,5 @@
+ CC ?= cc
+-CFLAGS ?= -O2 -Wall
++CFLAGS ?= -O2 -Wall -Wextra
+ PREFIX ?= /usr/local
+ 
+ all: greet

@@ -1,0 +1,24 @@
+diff -u s2/greet.c s3/greet.c
+--- s2/greet.c	2026-12-19 23:44:02.088768418 +0300
++++ s3/greet.c	2026-12-19 23:44:02.103762861 +0300
+@@ -5,7 +5,7 @@
+ #include <stdio.h>
+ #include <string.h>
+ 
+-#define GREETING "Hello"
++#define GREETING "Hi"
+ #define MAX_NAME 32
+ 
+ /* Печатает одну строку приветствия. */
+diff -u s1/Makefile s3/Makefile
+--- s1/Makefile	2026-12-19 23:44:02.076772863 +0300
++++ s3/Makefile	2026-12-19 23:44:02.114758786 +0300
+@@ -1,6 +1,6 @@
+ CC ?= cc
+-CFLAGS ?= -O2 -Wall
+-PREFIX ?= /usr/local
++CFLAGS ?= -O2 -Wall -Wextra
++PREFIX ?= /usr
+ 
+ all: greet
+ 
